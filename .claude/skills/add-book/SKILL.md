@@ -68,11 +68,24 @@ Open `bookshelf.html`, find `<ul class="book-grid">`, and insert the new `<li>` 
 - En dash for year ranges in captions: `&ndash;` (e.g. "1965&ndash;2024").
 - Accented characters: HTML entities (`&agrave;`, `&eacute;`, etc.).
 
-### 5. Do NOT run the build
+### 5. Add the book to the structured data
+
+`bookshelf.html` also lists every book in the `<script type="application/ld+json">` block, under `itemListElement`. Keep it in the same order as the grid:
+
+- Insert the new entry as the **first** item, with `"position": 1`, on a single line like the others.
+- Add 1 to the `position` of every existing book `ListItem`. Leave the `BreadcrumbList` positions alone.
+
+```json
+					{ "@type": "ListItem", "position": 1, "item": { "@type": "Book", "name": "<Title>", "author": { "@type": "Person", "name": "<Author>" }, "url": "<URL>", "image": "https://paolodona.com/img/books/<slug>.jpg" } },
+```
+
+For several authors, make `author` an array of `Person` objects. This is JSON, not HTML, so write apostrophes, ampersands and accented characters literally (no HTML entities). Check that the block still parses as JSON after editing.
+
+### 6. Do NOT run the build
 
 `bookshelf.html` is hand-edited — it is **not** a generated file. The build script does not touch it, and the bookshelf does not appear in `llms-full.txt`. So no `npm run build` is needed for a book addition.
 
-### 6. Show the diff and stop
+### 7. Show the diff and stop
 
 Show the user `git diff bookshelf.html` and `ls img/books/<slug>.jpg`. **Do not commit** unless the user explicitly asks. Do not push.
 
@@ -80,6 +93,7 @@ Show the user `git diff bookshelf.html` and `ls img/books/<slug>.jpg`. **Do not 
 
 - [ ] New `<li>` is the FIRST child of `<ul class="book-grid">`.
 - [ ] Indentation matches surrounding entries (tabs).
+- [ ] Structured data has the new book at position 1, positions are sequential, and the JSON parses.
 - [ ] `href` is reachable (verified with `WebFetch`).
 - [ ] Image file exists at `img/books/<slug>.jpg` and is a real cover image.
 - [ ] `title=`, `alt=`, and `<span class="book-caption">` all carry the same title and author.
