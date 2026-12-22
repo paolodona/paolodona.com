@@ -9,7 +9,7 @@
   "publisher": {
     "@id": "https://paolodona.com/#paolo"
   },
-  "dateModified": "2026-11-05",
+  "dateModified": "2026-12-22",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://paolodona.com/#paolo",
@@ -366,6 +366,14 @@
     }
   ],
   "blogPosts": [
+    {
+      "title": "Tuscany Trail 2025: two old bulls and a buck",
+      "url": "https://paolodona.com/blog/tuscany-trail-2025.html",
+      "markdownUrl": "https://paolodona.com/blog/tuscany-trail-2025.html.md",
+      "datePublished": "2026-12-22",
+      "summary": "Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.",
+      "wordCount": 475
+    },
     {
       "title": "ZibZib, a game that teaches kids to explain themselves",
       "url": "https://paolodona.com/blog/zibzib.html",
