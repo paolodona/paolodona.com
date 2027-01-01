@@ -11,3 +11,8 @@ Things Paolo Donà has built outside the day job.
 
 - URL: https://www.whatevernote.com
 - Summary: A lightning-fast, distributed, offline-first note-taking app.
+
+## Soft Hands
+
+- URL: https://handpan.paolodona.com
+- Summary: A phone app for learning the handpan from zero, both hands together.

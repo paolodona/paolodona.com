@@ -235,6 +235,11 @@
       "name": "Whatevernote",
       "url": "https://www.whatevernote.com",
       "summary": "A lightning-fast, distributed, offline-first note-taking app."
+    },
+    {
+      "name": "Soft Hands",
+      "url": "https://handpan.paolodona.com",
+      "summary": "A phone app for learning the handpan from zero, both hands together."
     }
   ],
   "books": [
@@ -366,6 +371,14 @@
     }
   ],
   "blogPosts": [
+    {
+      "title": "A handpan for Francesca, and an app to learn it in 30 minutes",
+      "url": "https://paolodona.com/blog/handpan-trainer.html",
+      "markdownUrl": "https://paolodona.com/blog/handpan-trainer.html.md",
+      "datePublished": "2027-01-01",
+      "summary": "I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.",
+      "wordCount": 321
+    },
     {
       "title": "I rebuilt my heating app in a day and a half",
       "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",

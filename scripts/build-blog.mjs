@@ -102,6 +102,11 @@ const sideProjects = [
 		name: 'Whatevernote',
 		url: 'https://www.whatevernote.com',
 		summary: 'A lightning-fast, distributed, offline-first note-taking app.'
+	},
+	{
+		name: 'Soft Hands',
+		url: 'https://handpan.paolodona.com',
+		summary: 'A phone app for learning the handpan from zero, both hands together.'
 	}
 ];
 
