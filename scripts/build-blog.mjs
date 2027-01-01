@@ -127,7 +127,7 @@ function readBooksFromPage() {
 function readProjectsFromPage() {
 	const html = readFileSync(join(root, 'side-projects.html'), 'utf8');
 	const projects = [];
-	const re = /<li class="entry">[\s\S]*?<h2 class="entry__title"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h2>\s*<p class="entry__summary">([\s\S]*?)<\/p>/g;
+	const re = /<li class="entry">[\s\S]*?<h2 class="entry__title"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h2>[\s\S]*?<p class="entry__summary">([\s\S]*?)<\/p>/g;
 	let match;
 	while ((match = re.exec(html))) {
 		const block = match[0] + html.slice(match.index + match[0].length, match.index + match[0].length + 400);

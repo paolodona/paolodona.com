@@ -1,7 +1,7 @@
 # I rebuilt my heating app in a day and a half
 
 - URL: https://paolodona.com/blog/rebuilding-my-heating-app.html
-- Published: 1st January 2027 (2027-01-01)
+- Published: 15th December 2026 (2026-12-15)
 - Summary: My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.
 
 My house in Italy has a Fantini Cosmi heating system: two gateways, 13 rooms, and a collection of thermostats, radiator valves and relays. The hardware does its job. The app that controls it, IntelliClima Plus, was driving me mad.
