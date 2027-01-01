@@ -47,3 +47,8 @@ Software developer and analyst roles at Archeometra and Supernet S.p.A., working
 
 - University of Padua: Master's degree in Computer Engineering, 2000
 - Istituto Tecnico Industriale, Belluno: Technical diploma in Electronics and Telecommunications, 1996
+
+## Speaking and interviews
+
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending.
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group.

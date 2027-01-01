@@ -910,8 +910,13 @@ body.lightbox-open { overflow: hidden; }
 	border-radius: 13px;
 }
 
-.latest-writing {
+.latest-writing,
+.appearances {
 	margin-top: 8px;
+}
+
+.appearances .entry__title {
+	font-size: 20px;
 }
 
 @media (min-width: 640px) {

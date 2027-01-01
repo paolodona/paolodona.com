@@ -1,6 +1,8 @@
 ---
 title: A handpan for Francesca, and an app to learn it in 30 minutes
 date: 2027-01-01
+updated: 2027-01-01
+image: /img/og/handpan-trainer.jpg
 slug: handpan-trainer
 summary: "I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour."
 ---

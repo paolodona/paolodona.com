@@ -10,6 +10,13 @@ My background blends deep technical expertise with commercial acumen. I'm as com
 
 Outside of work I'm a keen cyclist across road, gravel, and MTB, and I divide my time between Ireland and Northern Italy.
 
+Paolo Donà is also written Paolo Dona. He lives between Dublin, Ireland, and Northern Italy.
+
+## Speaking and interviews
+
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending.
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group.
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/paolodona

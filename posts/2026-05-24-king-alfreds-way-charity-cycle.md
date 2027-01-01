@@ -1,6 +1,8 @@
 ---
 title: Cycling King Alfred's Way for Focus Ireland and Crisis
 date: 2026-05-24
+updated: 2027-01-01
+image: /img/og/king-alfreds-way-charity-cycle.jpg
 slug: king-alfreds-way-charity-cycle
 summary: In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
 ---

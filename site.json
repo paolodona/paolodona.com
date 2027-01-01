@@ -42,9 +42,34 @@
         "value": "paolo.dona@gmail.com"
       }
     ],
+    "alternateName": "Paolo Dona",
     "locations": [
       "Dublin, Ireland",
       "Northern Italy"
+    ],
+    "homeLocation": [
+      {
+        "@type": "Place",
+        "name": "Dublin, Ireland",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dublin",
+          "addressCountry": "IE"
+        }
+      },
+      {
+        "@type": "Place",
+        "name": "Northern Italy",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IT"
+        }
+      }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/paolodona",
+      "https://github.com/paolodona",
+      "https://www.crunchbase.com/person/paolo-dona"
     ],
     "interests": [
       "Artificial Intelligence",
@@ -64,10 +89,6 @@
       "paolo.dona@staycity.com",
       "paolo.dona@gmail.com"
     ],
-    "sameAs": [
-      "https://www.linkedin.com/in/paolodona",
-      "https://github.com/paolodona"
-    ],
     "knowsAbout": [
       "Artificial Intelligence",
       "Automation",
@@ -80,6 +101,25 @@
       "Payments Infrastructure",
       "Property Management Systems",
       "Cycling"
+    ],
+    "subjectOf": [
+      {
+        "@type": "Event",
+        "name": "Under one roof: unifying the guest experience",
+        "url": "https://stripe.com/sessions/2026/under-one-roof-unifying",
+        "startDate": "2026-04-30",
+        "location": {
+          "@type": "Place",
+          "name": "San Francisco"
+        },
+        "description": "Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending."
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "From pilot to production at scale",
+        "url": "https://d3x.ai/podcast/paolo-staycity",
+        "description": "Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group."
+      }
     ],
     "hasOccupation": {
       "@type": "Occupation",
@@ -223,6 +263,25 @@
       "institution": "Istituto Tecnico Industriale, Belluno",
       "credential": "Technical diploma in Electronics and Telecommunications",
       "year": "1996"
+    }
+  ],
+  "appearances": [
+    {
+      "name": "Under one roof: unifying the guest experience",
+      "kind": "Talk",
+      "event": "Stripe Sessions 2026",
+      "date": "2026-04-30",
+      "location": "San Francisco",
+      "url": "https://stripe.com/sessions/2026/under-one-roof-unifying",
+      "notesUrl": "https://paolodona.com/blog/stripe-sessions-2026.html",
+      "summary": "Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending."
+    },
+    {
+      "name": "From pilot to production at scale",
+      "kind": "Podcast",
+      "event": "AI Lobby Talk",
+      "url": "https://d3x.ai/podcast/paolo-staycity",
+      "summary": "Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group."
     }
   ],
   "sideProjects": [
@@ -387,7 +446,9 @@
       "url": "https://paolodona.com/blog/handpan-trainer.html",
       "markdownUrl": "https://paolodona.com/blog/handpan-trainer.html.md",
       "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
       "summary": "I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.",
+      "image": "https://paolodona.com/img/og/handpan-trainer.jpg",
       "wordCount": 321
     },
     {
@@ -395,7 +456,9 @@
       "url": "https://paolodona.com/blog/tuscany-trail-2025.html",
       "markdownUrl": "https://paolodona.com/blog/tuscany-trail-2025.html.md",
       "datePublished": "2026-12-22",
+      "dateModified": "2027-01-01",
       "summary": "Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.",
+      "image": "https://paolodona.com/img/og/tuscany-trail-2025.jpg",
       "wordCount": 475
     },
     {
@@ -403,7 +466,9 @@
       "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",
       "markdownUrl": "https://paolodona.com/blog/rebuilding-my-heating-app.html.md",
       "datePublished": "2026-12-15",
+      "dateModified": "2027-01-01",
       "summary": "My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.",
+      "image": "https://paolodona.com/img/og/rebuilding-my-heating-app.jpg",
       "wordCount": 1039
     },
     {
@@ -411,7 +476,9 @@
       "url": "https://paolodona.com/blog/zibzib.html",
       "markdownUrl": "https://paolodona.com/blog/zibzib.html.md",
       "datePublished": "2026-11-05",
-      "summary": "I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.",
+      "dateModified": "2027-01-01",
+      "summary": "ZibZib is a speaking game I built for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.",
+      "image": "https://paolodona.com/img/og/zibzib.jpg",
       "wordCount": 800
     },
     {
@@ -419,7 +486,9 @@
       "url": "https://paolodona.com/blog/king-alfreds-way-charity-cycle.html",
       "markdownUrl": "https://paolodona.com/blog/king-alfreds-way-charity-cycle.html.md",
       "datePublished": "2026-05-24",
+      "dateModified": "2027-01-01",
       "summary": "In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.",
+      "image": "https://paolodona.com/img/og/king-alfreds-way-charity-cycle.jpg",
       "wordCount": 285
     },
     {
@@ -427,7 +496,9 @@
       "url": "https://paolodona.com/blog/opera-mcp.html",
       "markdownUrl": "https://paolodona.com/blog/opera-mcp.html.md",
       "datePublished": "2026-05-01",
+      "dateModified": "2027-01-01",
       "summary": "I built an MCP server that puts Oracle OPERA Cloud — one of the most quintessentially \"old-style enterprise\" systems in hospitality — behind a Claude prompt. Here is what changed when our team stopped clicking and started asking.",
+      "image": "https://paolodona.com/img/og.png",
       "wordCount": 1212
     },
     {
@@ -435,16 +506,20 @@
       "url": "https://paolodona.com/blog/stripe-sessions-2026.html",
       "markdownUrl": "https://paolodona.com/blog/stripe-sessions-2026.html.md",
       "datePublished": "2026-04-30",
+      "dateModified": "2027-01-01",
       "summary": "Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.",
-      "wordCount": 697
+      "image": "https://paolodona.com/img/og/stripe-sessions-2026.jpg",
+      "wordCount": 706
     },
     {
       "title": "Borrowing expertise: a 30-property Booking.com merchandising audit",
       "url": "https://paolodona.com/blog/merchandising-audit.html",
       "markdownUrl": "https://paolodona.com/blog/merchandising-audit.html.md",
       "datePublished": "2026-02-27",
-      "summary": "I am not a revenue manager and I am not a copywriter. Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit grounded in pricing theory, behavioural psychology and a real side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.",
-      "wordCount": 1733
+      "dateModified": "2027-01-01",
+      "summary": "Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit for Staycity Group, grounded in pricing theory, behavioural psychology and a side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.",
+      "image": "https://paolodona.com/img/og/merchandising-audit.jpg",
+      "wordCount": 1734
     }
   ],
   "feeds": {

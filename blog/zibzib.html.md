@@ -2,7 +2,9 @@
 
 - URL: https://paolodona.com/blog/zibzib.html
 - Published: 5th November 2026 (2026-11-05)
-- Summary: I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
+- Updated: 2027-01-01
+- Summary: ZibZib is a speaking game I built for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
+- Preview image: https://paolodona.com/img/og/zibzib.jpg
 
 Try explaining how to get to the nearest bar to someone who has never seen a street. It is harder than it sounds. You have to set the scene, put things in the right order, connect one step to the next, and resist the urge to say "the thing over there". Most adults I work with still struggle with this, and it is arguably the most useful skill in any job.
 
