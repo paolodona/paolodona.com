@@ -47,7 +47,7 @@
       "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",
       "image": "https://paolodona.com/img/paolodona.png",
       "inLanguage": "en",
-      "wordCount": 883,
+      "wordCount": 1039,
       "isPartOf": {
         "@id": "https://paolodona.com/blog.html#blog"
       }
@@ -145,8 +145,15 @@
 <p>Before writing any code we wrote a spec: my list of complaints, and what the app should do about each one. I also clicked through a mock-up until it felt right.</p>
 <p>Then, on Saturday night, I let Claude Code build it unattended while I slept. To keep it well away from my boiler, it first built a simulator of the Fantini cloud, with fake gateways, a thermal model of the rooms and faults it could inject. Everything was developed and tested against that.</p>
 <p>In the morning there was a working app, over a thousand passing tests, and an honest report listing what had not been proven on real hardware, including one end-to-end test that had failed. On Sunday I connected it to the real system, fixed what I found, and deployed it to my own server.</p>
+<h2>The trick: decoupling the app from Fantini</h2>
+<p>The biggest change is architectural. My app never talks to Fantini. It talks to my server, and my server talks to Fantini in the background. That one step made three things possible.</p>
+<ul>
+<li><strong>It is lightning fast.</strong> The server polls the Fantini cloud continuously, more often when someone is looking and less often overnight, and caches the answers heavily. The phone keeps its own copy too, so a screen never waits on Fantini. Commands are queued, sent and confirmed behind the scenes.</li>
+<li><strong>It remembers everything.</strong> Temperatures, humidity, settings and heating activity are logged over time, so I can see exactly what happened in a room and when.</li>
+<li><strong>It can apply data science to behaviour.</strong> With that history, the server can ask questions about how a room behaves rather than what it reads right now. Is it losing heat while the heating is on? Is a valve doing what it was told? Has it been cold and damp for days? None of that was possible with the original app.</li>
+</ul>
 <h2>What it does now</h2>
-<p>It is a web app that installs on the phone like any other. My server keeps in touch with the Fantini cloud, so screens open straight from cached data and commands run in the background. The heating hardware is untouched.</p>
+<p>It is a web app that installs on the phone like any other. The heating hardware is untouched.</p>
 <ul>
 <li><strong>One list of rooms</strong>, with no mention of gateways.</li>
 <li><strong>One-tap boost and pause</strong>, and a schedule editor that saves in the background.</li>

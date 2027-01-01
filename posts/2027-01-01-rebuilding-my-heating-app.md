@@ -54,9 +54,17 @@ Then, on Saturday night, I let Claude Code build it unattended while I slept. To
 
 In the morning there was a working app, over a thousand passing tests, and an honest report listing what had not been proven on real hardware, including one end-to-end test that had failed. On Sunday I connected it to the real system, fixed what I found, and deployed it to my own server.
 
+## The trick: decoupling the app from Fantini
+
+The biggest change is architectural. My app never talks to Fantini. It talks to my server, and my server talks to Fantini in the background. That one step made three things possible.
+
+- **It is lightning fast.** The server polls the Fantini cloud continuously, more often when someone is looking and less often overnight, and caches the answers heavily. The phone keeps its own copy too, so a screen never waits on Fantini. Commands are queued, sent and confirmed behind the scenes.
+- **It remembers everything.** Temperatures, humidity, settings and heating activity are logged over time, so I can see exactly what happened in a room and when.
+- **It can apply data science to behaviour.** With that history, the server can ask questions about how a room behaves rather than what it reads right now. Is it losing heat while the heating is on? Is a valve doing what it was told? Has it been cold and damp for days? None of that was possible with the original app.
+
 ## What it does now
 
-It is a web app that installs on the phone like any other. My server keeps in touch with the Fantini cloud, so screens open straight from cached data and commands run in the background. The heating hardware is untouched.
+It is a web app that installs on the phone like any other. The heating hardware is untouched.
 
 - **One list of rooms**, with no mention of gateways.
 - **One-tap boost and pause**, and a schedule editor that saves in the background.

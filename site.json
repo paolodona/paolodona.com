@@ -372,7 +372,7 @@
       "markdownUrl": "https://paolodona.com/blog/rebuilding-my-heating-app.html.md",
       "datePublished": "2027-01-01",
       "summary": "My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.",
-      "wordCount": 883
+      "wordCount": 1039
     },
     {
       "title": "Tuscany Trail 2025: two old bulls and a buck",
