@@ -15,18 +15,18 @@
 			<description>I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner&apos;s trainer in about half an hour.</description>
 		</item>
 		<item>
-			<title>I rebuilt my heating app in a day and a half</title>
-			<link>https://paolodona.com/blog/rebuilding-my-heating-app.html</link>
-			<guid isPermaLink="true">https://paolodona.com/blog/rebuilding-my-heating-app.html</guid>
-			<pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-			<description>My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.</description>
-		</item>
-		<item>
 			<title>Tuscany Trail 2025: two old bulls and a buck</title>
 			<link>https://paolodona.com/blog/tuscany-trail-2025.html</link>
 			<guid isPermaLink="true">https://paolodona.com/blog/tuscany-trail-2025.html</guid>
 			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
 			<description>Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.</description>
+		</item>
+		<item>
+			<title>I rebuilt my heating app in a day and a half</title>
+			<link>https://paolodona.com/blog/rebuilding-my-heating-app.html</link>
+			<guid isPermaLink="true">https://paolodona.com/blog/rebuilding-my-heating-app.html</guid>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<description>My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.</description>
 		</item>
 		<item>
 			<title>ZibZib, a game that teaches kids to explain themselves</title>

@@ -1,6 +1,6 @@
 ---
 title: I rebuilt my heating app in a day and a half
-date: 2027-01-01
+date: 2026-12-15
 slug: rebuilding-my-heating-app
 summary: "My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection."
 ---
