@@ -14,8 +14,8 @@ Paolo Donà is also written Paolo Dona. He lives between Dublin, Ireland, and No
 
 ## Speaking and interviews
 
-- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending.
-- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group.
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending. Notes: https://paolodona.com/blog/stripe-sessions-2026.html
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production. Notes: https://paolodona.com/blog/ai-lobby-talk.html
 
 ## Contact
 

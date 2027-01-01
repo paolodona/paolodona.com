@@ -126,8 +126,10 @@ const appearances = [
 		name: 'From pilot to production at scale',
 		kind: 'Podcast',
 		event: 'AI Lobby Talk',
+		date: '2025-12-19',
 		url: 'https://d3x.ai/podcast/paolo-staycity',
-		summary: 'Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group.'
+		notesUrl: `${SITE_URL}/blog/ai-lobby-talk.html`,
+		summary: 'First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production.'
 	}
 ];
 
@@ -223,7 +225,7 @@ Paolo Donà is also written Paolo Dona. He lives between Dublin, Ireland, and No
 
 ## Speaking and interviews
 
-${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}`).join('\n')}
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
 
 ## Contact
 
@@ -251,7 +253,7 @@ ${education.map(item => `- ${item.institution}: ${item.credential}, ${item.year}
 
 ## Speaking and interviews
 
-${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}`).join('\n')}
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
 `
 	},
 	{
@@ -626,7 +628,7 @@ const siteJson = {
 			'@type': item.kind === 'Podcast' ? 'PodcastEpisode' : 'Event',
 			name: item.name,
 			url: item.url,
-			...(item.date ? { startDate: item.date } : {}),
+			...(item.date ? (item.kind === 'Podcast' ? { datePublished: item.date } : { startDate: item.date }) : {}),
 			...(item.location ? { location: { '@type': 'Place', name: item.location } } : {}),
 			description: item.summary
 		})),
@@ -736,7 +738,7 @@ ${STATIC_PAGES.map(page => `- [${page.title}](${SITE_URL}${page.markdownPath}): 
 
 ## Speaking and interviews
 
-${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}`).join('\n')}
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
 
 ## Blog Posts
 

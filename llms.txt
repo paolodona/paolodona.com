@@ -21,8 +21,8 @@ Personal website of Paolo Donà (https://paolodona.com), also written Paolo Dona
 
 ## Speaking and interviews
 
-- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending.
-- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): Conversation with D3x about moving AI guest communication from pilots into production across Staycity Group.
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending. Notes: https://paolodona.com/blog/stripe-sessions-2026.html
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production. Notes: https://paolodona.com/blog/ai-lobby-talk.html
 
 ## Blog Posts
 
@@ -34,6 +34,7 @@ Personal website of Paolo Donà (https://paolodona.com), also written Paolo Dona
 - [Talking to Oracle OPERA in plain English](https://paolodona.com/blog/opera-mcp.html.md): 1st May 2026. I built an MCP server that puts Oracle OPERA Cloud — one of the most quintessentially "old-style enterprise" systems in hospitality — behind a Claude prompt. Here is what changed when our team stopped clicking and started asking.
 - [Speaking at Stripe Sessions 2026 in San Francisco](https://paolodona.com/blog/stripe-sessions-2026.html.md): 30th April 2026. Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.
 - [Borrowing expertise: a 30-property Booking.com merchandising audit](https://paolodona.com/blog/merchandising-audit.html.md): 27th February 2026. Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit for Staycity Group, grounded in pricing theory, behavioural psychology and a side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
+- [From pilot to production at scale](https://paolodona.com/blog/ai-lobby-talk.html.md): 19th December 2025. I was the first guest on AI Lobby Talk, the D3x podcast hosted by Jason Noronha. We recorded it at the Wilde aparthotel in Vienna and talked about moving AI at Staycity Group from pilots into production.
 
 ## Contact
 
