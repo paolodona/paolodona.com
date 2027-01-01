@@ -15,7 +15,7 @@
 	<meta property="og:title" content="Paolo Don&agrave; — CIO at Staycity Group">
 	<meta property="og:description" content="Software engineer turned executive. CIO at Staycity Group. Keenly interested in AI, automation, and building small, fast-paced, world-class technical teams.">
 	<meta property="og:url" content="https://paolodona.com/">
-	<meta property="og:image" content="https://paolodona.com/img/paolodona.png">
+	<meta property="og:image" content="https://paolodona.com/img/og.png">
 	<meta property="profile:first_name" content="Paolo">
 	<meta property="profile:last_name" content="Don&agrave;">
 
@@ -23,13 +23,14 @@
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Paolo Don&agrave; — CIO at Staycity Group">
 	<meta name="twitter:description" content="Software engineer turned executive. CIO at Staycity Group. Keenly interested in AI, automation, and building small, fast-paced, world-class technical teams.">
-	<meta name="twitter:image" content="https://paolodona.com/img/paolodona.png">
+	<meta name="twitter:image" content="https://paolodona.com/img/og.png">
 
-	<link rel="shortcut icon" href="/img/paolodona.png">
-	<link rel="apple-touch-icon" href="/img/paolodona.png">
+	<link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
+	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 	<link rel="alternate" type="application/rss+xml" title="Paolo Don&agrave; — Blog" href="/feed.xml">
 	<link rel="alternate" type="text/markdown" title="About — Markdown" href="/index.html.md">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+	<link rel="preload" href="/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="/css/custom.css">
 
 	<script type="application/ld+json">
@@ -128,6 +129,7 @@
 	</script>
 </head>
 <body>
+	<a class="skip-link" href="#content">Skip to content</a>
 	<main class="page">
 		<nav class="site-nav" aria-label="Primary">
 			<a href="/" aria-current="page">About</a>
@@ -136,9 +138,10 @@
 			<a href="/bookshelf.html">Bookshelf</a>
 			<a href="/blog.html">Blog</a>
 		</nav>
+		<div id="content" tabindex="-1">
 
 		<section class="hero">
-			<img class="hero__photo" src="/img/paolodona.png" alt="Paolo Don&agrave;">
+			<img class="hero__photo" src="/img/paolodona.png" alt="Paolo Don&agrave;" width="400" height="400">
 			<div>
 				<h1 class="hero__name">Paolo Don&agrave;</h1>
 				<p class="hero__tagline">Software engineer &amp; startup entrepreneur turned technologist and C-level executive. Chief Information Officer at <a href="https://www.staycity.com">Staycity Group</a>, Europe's leading aparthotel operator.</p>
@@ -162,9 +165,35 @@
 			<p>I&rsquo;m a keen cyclist &mdash; road, gravel, MTB, all of them &mdash; and enjoy long rides and adventures with other &ldquo;middle-aged men in lycra.&rdquo; I divide my time between Ireland and Northern Italy, enjoying both the energy of Dublin and the beauty of the Italian mountains.</p>
 		</section>
 
+		<section class="latest-writing">
+			<h2>Latest writing</h2>
+			<ul class="entry-list">
+			<!-- latest:start -->
+			<li class="entry">
+				<h2 class="entry__title"><a href="/blog/handpan-trainer.html">A handpan for Francesca, and an app to learn it in 30 minutes</a></h2>
+				<p class="entry__meta">1st January 2027</p>
+				<p class="entry__summary">I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.</p>
+			</li>
+			<li class="entry">
+				<h2 class="entry__title"><a href="/blog/rebuilding-my-heating-app.html">I rebuilt my heating app in a day and a half</a></h2>
+				<p class="entry__meta">1st January 2027</p>
+				<p class="entry__summary">My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.</p>
+			</li>
+			<li class="entry">
+				<h2 class="entry__title"><a href="/blog/tuscany-trail-2025.html">Tuscany Trail 2025: two old bulls and a buck</a></h2>
+				<p class="entry__meta">22nd December 2026</p>
+				<p class="entry__summary">Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.</p>
+			</li>
+			<!-- latest:end -->
+			</ul>
+			<p><a href="/blog.html">All posts</a></p>
+		</section>
+
+		</div>
+
 		<footer class="site-footer">
-			<span>&copy; 2026 Paolo Don&agrave;</span>
-			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
+			<span>&copy; 2027 Paolo Don&agrave;</span>
+			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="/feed.xml">RSS</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
 		</footer>
 	</main>
 	<script src="/js/external-links.js" defer></script>

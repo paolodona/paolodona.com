@@ -7,12 +7,16 @@
 
 	const overlay = document.createElement('div');
 	overlay.className = 'lightbox';
+	overlay.setAttribute('role', 'dialog');
+	overlay.setAttribute('aria-modal', 'true');
+	overlay.setAttribute('aria-label', 'Image viewer');
+	overlay.setAttribute('aria-hidden', 'true');
 	overlay.innerHTML = `
-		<button class="lightbox__close" aria-label="Close">×</button>
-		<button class="lightbox__nav lightbox__nav--prev" aria-label="Previous">‹</button>
-		<button class="lightbox__nav lightbox__nav--next" aria-label="Next">›</button>
+		<button class="lightbox__close" type="button" aria-label="Close">×</button>
+		<button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous">‹</button>
+		<button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next">›</button>
 		<img alt="">
-		<div class="lightbox__counter"></div>
+		<div class="lightbox__counter" aria-live="polite"></div>
 	`;
 	document.body.appendChild(overlay);
 
@@ -24,6 +28,11 @@
 
 	let group = [];
 	let index = 0;
+	let lastFocus = null;
+
+	function focusables() {
+		return [closeBtn, prevBtn, nextBtn].filter((el) => el.style.display !== 'none');
+	}
 
 	function show(i) {
 		if (!group.length) return;
@@ -41,15 +50,20 @@
 		const groupEl = trigger.closest('[data-lightbox-group]') || trigger.closest('.gallery') || document;
 		group = Array.from(groupEl.querySelectorAll('[data-lightbox]'));
 		const i = group.indexOf(trigger);
+		lastFocus = trigger;
 		show(i >= 0 ? i : 0);
 		overlay.classList.add('is-open');
+		overlay.setAttribute('aria-hidden', 'false');
 		document.body.classList.add('lightbox-open');
+		closeBtn.focus();
 	}
 
 	function close() {
 		overlay.classList.remove('is-open');
+		overlay.setAttribute('aria-hidden', 'true');
 		document.body.classList.remove('lightbox-open');
 		setTimeout(() => { imgEl.src = ''; }, 200);
+		if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
 	}
 
 	triggers.forEach(t => {
@@ -66,8 +80,26 @@
 
 	document.addEventListener('keydown', (e) => {
 		if (!overlay.classList.contains('is-open')) return;
-		if (e.key === 'Escape') close();
-		else if (e.key === 'ArrowLeft') show(index - 1);
+		if (e.key === 'Escape') {
+			e.preventDefault();
+			close();
+		} else if (e.key === 'ArrowLeft') show(index - 1);
 		else if (e.key === 'ArrowRight') show(index + 1);
+		else if (e.key === 'Tab') {
+			const items = focusables();
+			if (!items.length) return;
+			const first = items[0];
+			const last = items[items.length - 1];
+			if (e.shiftKey && document.activeElement === first) {
+				e.preventDefault();
+				last.focus();
+			} else if (!e.shiftKey && document.activeElement === last) {
+				e.preventDefault();
+				first.focus();
+			} else if (!items.includes(document.activeElement)) {
+				e.preventDefault();
+				first.focus();
+			}
+		}
 	});
 })();

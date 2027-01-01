@@ -2,12 +2,12 @@
 title: Cycling King Alfred's Way for Focus Ireland and Crisis
 date: 2026-05-24
 slug: king-alfreds-way-charity-cycle
-summary: In June I will ride King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
+summary: In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
 ---
 
-From 3-5 June 2026, I will be taking on King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
+From 3-5 June 2026, I rode King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
 
-We are riding in memory of Keith Freeman, our former Chief Operating Officer, who passed away last year. Keith lived in Winchester, and he cared deeply about supporting people experiencing homelessness. That makes this route, and this cause, feel especially meaningful.
+We rode in memory of Keith Freeman, our former Chief Operating Officer, who passed away the year before. Keith lived in Winchester, and he cared deeply about supporting people experiencing homelessness. That made this route, and this cause, feel especially meaningful.
 
 <div class="charity-gallery" aria-label="Staycity charity cycling photos">
 	<figure class="charity-gallery__hero">
@@ -26,9 +26,9 @@ We are riding in memory of Keith Freeman, our former Chief Operating Officer, wh
 	</div>
 </div>
 
-The full ride is roughly 350 km, with around 5,000 metres of climbing and a lot of off-road terrain. It will be a proper challenge, but I am lucky in my life. Through my work I get to travel, meet incredible people, and experience opportunities that many others simply do not have. Taking part in this ride feels like a small way of giving something back.
+The full ride is roughly 350 km, with around 5,000 metres of climbing and a lot of off-road terrain. It was a proper challenge, and I am lucky in my life. Through my work I get to travel, meet incredible people, and experience opportunities that many others simply do not have. Taking part in this ride felt like a small way of giving something back.
 
-We are raising funds for [Focus Ireland](https://www.focusireland.ie/) and [Crisis](https://www.crisis.org.uk/), two charities doing vital work for people facing homelessness in Ireland and the UK.
+We rode to raise funds for [Focus Ireland](https://www.focusireland.ie/) and [Crisis](https://www.crisis.org.uk/), two charities doing vital work for people facing homelessness in Ireland and the UK.
 
 If you are able to support the ride, I would really appreciate it:
 
@@ -36,8 +36,8 @@ If you are able to support the ride, I would really appreciate it:
 
 Any contribution, big or small, will make a difference.
 
-For Staycity colleagues joining different parts of the ride, I have also put together a simple route hub with Komoot, Strava, GPX downloads, and Google Maps links for each stage:
+For Staycity colleagues who joined different parts of the ride, I put together a route hub with Komoot, Strava, GPX downloads, and Google Maps links for each stage:
 
 [King Alfred's Way route links](/king-alfreds-way/)
 
-Thank you for your support. I will share updates along the way.
+Thank you for your support.

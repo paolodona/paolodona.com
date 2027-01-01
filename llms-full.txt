@@ -98,17 +98,22 @@ Things Paolo Donà has built outside the day job.
 ## Este Bike Website
 
 - URL: https://www.estebike.it
-- Summary: Local cycling club website for Este Bike in Este, Italy, the home base for road, gravel and MTB rides in the Veneto.
+- Summary: My local cycling club in Este, Italy — the home base for my road, gravel and MTB rides whenever I’m back in the Veneto.
 
 ## Whatevernote
 
 - URL: https://www.whatevernote.com
-- Summary: A lightning-fast, distributed, offline-first note-taking app.
+- Summary: A lightning-fast, distributed, offline-first note-taking app. I’m OCD about my TODO lists!
+
+## ZibZib
+
+- URL: https://zibzib.it
+- Summary: A speaking game in Italian for kids: a friendly alien asks questions, you answer out loud, and you practise explaining things clearly while collecting new words. Play it at zibzib.it.
 
 ## Soft Hands
 
 - URL: https://handpan.paolodona.com
-- Summary: A phone app for learning the handpan from zero, both hands together.
+- Summary: A handpan trainer for complete beginners, built for my wife’s Christmas present. Try it at handpan.paolodona.com.
 
 ---
 
@@ -121,11 +126,12 @@ Things Paolo Donà has built outside the day job.
 
 A selection of books Paolo Donà is reading or has read and enjoyed.
 
+- [Radical Candor](https://www.radicalcandor.com/the-book) by Kim Scott
 - [Scaling People](https://press.stripe.com/scaling-people) by Claire Hughes Johnson
 - [Slow Productivity](https://www.amazon.co.uk/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X) by Cal Newport
 - [Four Thousand Weeks](https://www.amazon.co.uk/Four-Thousand-Weeks-Embrace-thousand/dp/1784704008) by Oliver Burkeman
 - [Indistractable](https://www.amazon.co.uk/Indistractable-Control-Your-Attention-Choose/dp/1526610205) by Nir Eyal
-- [Building a Second Brain](https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte) by Tiago Forte
+- [Building a Second Brain](https://buildingasecondbrain.com/book) by Tiago Forte
 - [Essentialism](https://www.amazon.co.uk/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0753555166) by Greg McKeown
 - [Priceless](https://www.amazon.co.uk/Priceless-Hidden-Psychology-William-Poundstone/dp/1851688293) by William Poundstone
 - [High Growth Handbook](https://press.stripe.com/high-growth-handbook) by Elad Gil
@@ -158,7 +164,7 @@ Occasional notes by Paolo Donà on technology, leadership, AI, and life.
 - [I rebuilt my heating app in a day and a half](https://paolodona.com/blog/rebuilding-my-heating-app.html): My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.
 - [Tuscany Trail 2025: two old bulls and a buck](https://paolodona.com/blog/tuscany-trail-2025.html): Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.
 - [ZibZib, a game that teaches kids to explain themselves](https://paolodona.com/blog/zibzib.html): I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
-- [Cycling King Alfred's Way for Focus Ireland and Crisis](https://paolodona.com/blog/king-alfreds-way-charity-cycle.html): In June I will ride King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
+- [Cycling King Alfred's Way for Focus Ireland and Crisis](https://paolodona.com/blog/king-alfreds-way-charity-cycle.html): In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
 - [Talking to Oracle OPERA in plain English](https://paolodona.com/blog/opera-mcp.html): I built an MCP server that puts Oracle OPERA Cloud — one of the most quintessentially "old-style enterprise" systems in hospitality — behind a Claude prompt. Here is what changed when our team stopped clicking and started asking.
 - [Speaking at Stripe Sessions 2026 in San Francisco](https://paolodona.com/blog/stripe-sessions-2026.html): Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.
 - [Borrowing expertise: a 30-property Booking.com merchandising audit](https://paolodona.com/blog/merchandising-audit.html): I am not a revenue manager and I am not a copywriter. Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit grounded in pricing theory, behavioural psychology and a real side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
@@ -391,11 +397,11 @@ It is built for my family, so it is rough in places, but you are welcome to try 
 - URL: https://paolodona.com/blog/king-alfreds-way-charity-cycle.html
 - Markdown: https://paolodona.com/blog/king-alfreds-way-charity-cycle.html.md
 - Published: 24th May 2026 (2026-05-24)
-- Summary: In June I will ride King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
+- Summary: In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
 
-From 3-5 June 2026, I will be taking on King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
+From 3-5 June 2026, I rode King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
 
-We are riding in memory of Keith Freeman, our former Chief Operating Officer, who passed away last year. Keith lived in Winchester, and he cared deeply about supporting people experiencing homelessness. That makes this route, and this cause, feel especially meaningful.
+We rode in memory of Keith Freeman, our former Chief Operating Officer, who passed away the year before. Keith lived in Winchester, and he cared deeply about supporting people experiencing homelessness. That made this route, and this cause, feel especially meaningful.
 
 <div class="charity-gallery" aria-label="Staycity charity cycling photos">
 	<figure class="charity-gallery__hero">
@@ -414,9 +420,9 @@ We are riding in memory of Keith Freeman, our former Chief Operating Officer, wh
 	</div>
 </div>
 
-The full ride is roughly 350 km, with around 5,000 metres of climbing and a lot of off-road terrain. It will be a proper challenge, but I am lucky in my life. Through my work I get to travel, meet incredible people, and experience opportunities that many others simply do not have. Taking part in this ride feels like a small way of giving something back.
+The full ride is roughly 350 km, with around 5,000 metres of climbing and a lot of off-road terrain. It was a proper challenge, and I am lucky in my life. Through my work I get to travel, meet incredible people, and experience opportunities that many others simply do not have. Taking part in this ride felt like a small way of giving something back.
 
-We are raising funds for [Focus Ireland](https://www.focusireland.ie/) and [Crisis](https://www.crisis.org.uk/), two charities doing vital work for people facing homelessness in Ireland and the UK.
+We rode to raise funds for [Focus Ireland](https://www.focusireland.ie/) and [Crisis](https://www.crisis.org.uk/), two charities doing vital work for people facing homelessness in Ireland and the UK.
 
 If you are able to support the ride, I would really appreciate it:
 
@@ -424,11 +430,11 @@ If you are able to support the ride, I would really appreciate it:
 
 Any contribution, big or small, will make a difference.
 
-For Staycity colleagues joining different parts of the ride, I have also put together a simple route hub with Komoot, Strava, GPX downloads, and Google Maps links for each stage:
+For Staycity colleagues who joined different parts of the ride, I put together a route hub with Komoot, Strava, GPX downloads, and Google Maps links for each stage:
 
 [King Alfred's Way route links](/king-alfreds-way/)
 
-Thank you for your support. I will share updates along the way.
+Thank you for your support.
 
 ---
 

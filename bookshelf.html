@@ -12,15 +12,17 @@
 	<meta property="og:title" content="Bookshelf — Paolo Don&agrave;">
 	<meta property="og:description" content="A selection of books I&rsquo;m reading or I&rsquo;ve read and enjoyed.">
 	<meta property="og:url" content="https://paolodona.com/bookshelf.html">
-	<meta property="og:image" content="https://paolodona.com/img/paolodona.png">
+	<meta property="og:image" content="https://paolodona.com/img/og.png">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Bookshelf — Paolo Don&agrave;">
 	<meta name="twitter:description" content="A selection of books I&rsquo;m reading or I&rsquo;ve read and enjoyed.">
-	<meta name="twitter:image" content="https://paolodona.com/img/paolodona.png">
-	<link rel="shortcut icon" href="/img/paolodona.png">
+	<meta name="twitter:image" content="https://paolodona.com/img/og.png">
+	<link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
+	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 	<link rel="alternate" type="application/rss+xml" title="Paolo Don&agrave; — Blog" href="/feed.xml">
 	<link rel="alternate" type="text/markdown" title="Bookshelf — Markdown" href="/bookshelf.html.md">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+	<link rel="preload" href="/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="/css/custom.css">
 	<script type="application/ld+json">
 	{
@@ -46,7 +48,7 @@
 					{ "@type": "ListItem", "position": 3, "item": { "@type": "Book", "name": "Slow Productivity", "author": { "@type": "Person", "name": "Cal Newport" }, "url": "https://www.amazon.co.uk/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X", "image": "https://paolodona.com/img/books/slow-productivity.jpg" } },
 					{ "@type": "ListItem", "position": 4, "item": { "@type": "Book", "name": "Four Thousand Weeks", "author": { "@type": "Person", "name": "Oliver Burkeman" }, "url": "https://www.amazon.co.uk/Four-Thousand-Weeks-Embrace-thousand/dp/1784704008", "image": "https://paolodona.com/img/books/four-thousand-weeks.jpg" } },
 					{ "@type": "ListItem", "position": 5, "item": { "@type": "Book", "name": "Indistractable", "author": { "@type": "Person", "name": "Nir Eyal" }, "url": "https://www.amazon.co.uk/Indistractable-Control-Your-Attention-Choose/dp/1526610205", "image": "https://paolodona.com/img/books/indistractable.jpg" } },
-					{ "@type": "ListItem", "position": 6, "item": { "@type": "Book", "name": "Building a Second Brain", "author": { "@type": "Person", "name": "Tiago Forte" }, "url": "https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte", "image": "https://paolodona.com/img/books/building-a-second-brain.jpg" } },
+					{ "@type": "ListItem", "position": 6, "item": { "@type": "Book", "name": "Building a Second Brain", "author": { "@type": "Person", "name": "Tiago Forte" }, "url": "https://buildingasecondbrain.com/book", "image": "https://paolodona.com/img/books/building-a-second-brain.jpg" } },
 					{ "@type": "ListItem", "position": 7, "item": { "@type": "Book", "name": "Essentialism", "author": { "@type": "Person", "name": "Greg McKeown" }, "url": "https://www.amazon.co.uk/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0753555166", "image": "https://paolodona.com/img/books/essentialism.jpg" } },
 					{ "@type": "ListItem", "position": 8, "item": { "@type": "Book", "name": "Priceless", "author": { "@type": "Person", "name": "William Poundstone" }, "url": "https://www.amazon.co.uk/Priceless-Hidden-Psychology-William-Poundstone/dp/1851688293", "image": "https://paolodona.com/img/books/priceless.jpg" } },
 					{ "@type": "ListItem", "position": 9, "item": { "@type": "Book", "name": "High Growth Handbook", "author": { "@type": "Person", "name": "Elad Gil" }, "url": "https://press.stripe.com/high-growth-handbook", "image": "https://paolodona.com/img/books/high-growth-handbook.jpg" } },
@@ -77,6 +79,7 @@
 	</script>
 </head>
 <body>
+	<a class="skip-link" href="#content">Skip to content</a>
 	<main class="page">
 		<nav class="site-nav" aria-label="Primary">
 			<a href="/">About</a>
@@ -85,6 +88,7 @@
 			<a href="/bookshelf.html" aria-current="page">Bookshelf</a>
 			<a href="/blog.html">Blog</a>
 		</nav>
+		<div id="content" tabindex="-1">
 
 		<h1>Bookshelf</h1>
 		<p>A selection of books I&rsquo;m reading or I&rsquo;ve read and enjoyed.</p>
@@ -92,133 +96,133 @@
 		<ul class="book-grid">
 			<li>
 				<a href="https://www.radicalcandor.com/the-book" target="_blank" rel="noopener" title="Radical Candor — Kim Scott">
-					<img src="img/books/radical-candor.jpg" alt="Radical Candor by Kim Scott">
+					<img src="/img/books/radical-candor.jpg" alt="Radical Candor by Kim Scott" width="330" height="500">
 					<span class="book-caption">Radical Candor<span class="book-author">Kim Scott</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://press.stripe.com/scaling-people" target="_blank" rel="noopener" title="Scaling People — Claire Hughes Johnson">
-					<img src="img/books/scaling-people.jpg" alt="Scaling People by Claire Hughes Johnson">
+					<img src="/img/books/scaling-people.jpg" alt="Scaling People by Claire Hughes Johnson" width="232" height="342">
 					<span class="book-caption">Scaling People<span class="book-author">Claire Hughes Johnson</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X" target="_blank" rel="noopener" title="Slow Productivity — Cal Newport">
-					<img src="img/books/slow-productivity.jpg" alt="Slow Productivity by Cal Newport">
+					<img src="/img/books/slow-productivity.jpg" alt="Slow Productivity by Cal Newport" width="327" height="500">
 					<span class="book-caption">Slow Productivity<span class="book-author">Cal Newport</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Four-Thousand-Weeks-Embrace-thousand/dp/1784704008" target="_blank" rel="noopener" title="Four Thousand Weeks — Oliver Burkeman">
-					<img src="img/books/four-thousand-weeks.jpg" alt="Four Thousand Weeks by Oliver Burkeman">
+					<img src="/img/books/four-thousand-weeks.jpg" alt="Four Thousand Weeks by Oliver Burkeman" width="327" height="500">
 					<span class="book-caption">Four Thousand Weeks<span class="book-author">Oliver Burkeman</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Indistractable-Control-Your-Attention-Choose/dp/1526610205" target="_blank" rel="noopener" title="Indistractable — Nir Eyal">
-					<img src="img/books/indistractable.jpg" alt="Indistractable by Nir Eyal">
+					<img src="/img/books/indistractable.jpg" alt="Indistractable by Nir Eyal" width="327" height="500">
 					<span class="book-caption">Indistractable<span class="book-author">Nir Eyal</span></span>
 				</a>
 			</li>
 			<li>
-				<a href="https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte" target="_blank" rel="noopener" title="Building a Second Brain — Tiago Forte">
-					<img src="img/books/building-a-second-brain.jpg" alt="Building a Second Brain by Tiago Forte">
+				<a href="https://buildingasecondbrain.com/book" target="_blank" rel="noopener" title="Building a Second Brain — Tiago Forte">
+					<img src="/img/books/building-a-second-brain.jpg" alt="Building a Second Brain by Tiago Forte" width="993" height="1500">
 					<span class="book-caption">Building a Second Brain<span class="book-author">Tiago Forte</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0753555166" target="_blank" rel="noopener" title="Essentialism — Greg McKeown">
-					<img src="img/books/essentialism.jpg" alt="Essentialism by Greg McKeown">
+					<img src="/img/books/essentialism.jpg" alt="Essentialism by Greg McKeown" width="312" height="500">
 					<span class="book-caption">Essentialism<span class="book-author">Greg McKeown</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Priceless-Hidden-Psychology-William-Poundstone/dp/1851688293" target="_blank" rel="noopener" title="Priceless — William Poundstone">
-					<img src="img/books/priceless.jpg" alt="Priceless by William Poundstone">
+					<img src="/img/books/priceless.jpg" alt="Priceless by William Poundstone" width="383" height="574">
 					<span class="book-caption">Priceless<span class="book-author">William Poundstone</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://press.stripe.com/high-growth-handbook" target="_blank" rel="noopener" title="High Growth Handbook — Elad Gil">
-					<img src="img/books/high-growth-handbook.jpg" alt="High Growth Handbook by Elad Gil">
+					<img src="/img/books/high-growth-handbook.jpg" alt="High Growth Handbook by Elad Gil" width="1706" height="2560">
 					<span class="book-caption">High Growth Handbook<span class="book-author">Elad Gil</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.principles.com/" target="_blank" rel="noopener" title="Principles — Ray Dalio">
-					<img src="img/books/principles.jpg" alt="Principles by Ray Dalio">
+					<img src="/img/books/principles.jpg" alt="Principles by Ray Dalio" width="667" height="1000">
 					<span class="book-caption">Principles<span class="book-author">Ray Dalio</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.principles.com/" target="_blank" rel="noopener" title="Principles for Dealing with the Changing World Order — Ray Dalio">
-					<img src="img/books/changing-world-order.jpg" alt="Principles for Dealing with the Changing World Order by Ray Dalio">
+					<img src="/img/books/changing-world-order.jpg" alt="Principles for Dealing with the Changing World Order by Ray Dalio" width="667" height="1000">
 					<span class="book-caption">The Changing World Order<span class="book-author">Ray Dalio</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.gatesnotes.com/How-to-Avoid-a-Climate-Disaster-announcement" target="_blank" rel="noopener" title="How to Avoid a Climate Disaster — Bill Gates">
-					<img src="img/books/how-to-avoid-a-climate-disaster.jpg" alt="How to Avoid a Climate Disaster by Bill Gates">
+					<img src="/img/books/how-to-avoid-a-climate-disaster.jpg" alt="How to Avoid a Climate Disaster by Bill Gates" width="800" height="1200">
 					<span class="book-caption">How to Avoid a Climate Disaster<span class="book-author">Bill Gates</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Permanent-Record-Edward-Snowden/dp/1529035694" target="_blank" rel="noopener" title="Permanent Record — Edward Snowden">
-					<img src="img/books/permanent-record.jpg" alt="Permanent Record by Edward Snowden">
+					<img src="/img/books/permanent-record.jpg" alt="Permanent Record by Edward Snowden" width="800" height="1200">
 					<span class="book-caption">Permanent Record<span class="book-author">Edward Snowden</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Freakonomics-Rogue-Economist-Explores-Everything/dp/0141030089" target="_blank" rel="noopener" title="Freakonomics — Steven D. Levitt &amp; Stephen J. Dubner">
-					<img src="img/books/freakonomics.jpg" alt="Freakonomics by Steven D. Levitt and Stephen J. Dubner">
+					<img src="/img/books/freakonomics.jpg" alt="Freakonomics by Steven D. Levitt and Stephen J. Dubner" width="267" height="400">
 					<span class="book-caption">Freakonomics<span class="book-author">Steven D. Levitt &amp; Stephen J. Dubner</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://the-coming-wave.com/" target="_blank" rel="noopener" title="The Coming Wave — Mustafa Suleyman">
-					<img src="img/books/the-coming-wave.jpg" alt="The Coming Wave by Mustafa Suleyman">
+					<img src="/img/books/the-coming-wave.jpg" alt="The Coming Wave by Mustafa Suleyman" width="267" height="400">
 					<span class="book-caption">The Coming Wave<span class="book-author">Mustafa Suleyman</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Digital-Minimalism-Choosing-Focused-Noisy/dp/0241341132" target="_blank" rel="noopener" title="Digital Minimalism — Cal Newport">
-					<img src="img/books/digital-minimalism.jpg" alt="Digital Minimalism by Cal Newport">
+					<img src="/img/books/digital-minimalism.jpg" alt="Digital Minimalism by Cal Newport" width="267" height="400">
 					<span class="book-caption">Digital Minimalism<span class="book-author">Cal Newport</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://basecamp.com/books" target="_blank" rel="noopener" title="It Doesn't Have to Be Crazy at Work — Jason Fried &amp; David Heinemeier Hansson">
-					<img src="img/books/it-doesnt-have-to-be-crazy-at-work.jpg" alt="It Doesn't Have to Be Crazy at Work by Jason Fried and David Heinemeier Hansson">
+					<img src="/img/books/it-doesnt-have-to-be-crazy-at-work.jpg" alt="It Doesn't Have to Be Crazy at Work by Jason Fried and David Heinemeier Hansson" width="267" height="400">
 					<span class="book-caption">It Doesn&rsquo;t Have to Be Crazy at Work<span class="book-author">Jason Fried &amp; David Heinemeier Hansson</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Deep-Work-Focused-Success-Distracted/dp/0349411905" target="_blank" rel="noopener" title="Deep Work — Cal Newport">
-					<img src="img/books/deep-work.jpg" alt="Deep Work by Cal Newport">
+					<img src="/img/books/deep-work.jpg" alt="Deep Work by Cal Newport" width="267" height="400">
 					<span class="book-caption">Deep Work<span class="book-author">Cal Newport</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Evil-Plans-Having-Road-Domination/dp/1591843847" target="_blank" rel="noopener" title="Evil Plans — Hugh MacLeod">
-					<img src="img/books/evil-plans.jpg" alt="Evil Plans by Hugh MacLeod">
+					<img src="/img/books/evil-plans.jpg" alt="Evil Plans by Hugh MacLeod" width="267" height="400">
 					<span class="book-caption">Evil Plans<span class="book-author">Hugh MacLeod</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.amazon.co.uk/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X" target="_blank" rel="noopener" title="Profit First — Mike Michalowicz">
-					<img src="img/books/profit-first.jpg" alt="Profit First by Mike Michalowicz">
+					<img src="/img/books/profit-first.jpg" alt="Profit First by Mike Michalowicz" width="267" height="400">
 					<span class="book-caption">Profit First<span class="book-author">Mike Michalowicz</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener" title="Berkshire Hathaway: Letters to Shareholders 1965-2024 — Warren E. Buffett">
-					<img src="img/books/berkshire-hathaway-letters.jpg" alt="Berkshire Hathaway: Letters to Shareholders 1965-2024 by Warren E. Buffett">
+					<img src="/img/books/berkshire-hathaway-letters.jpg" alt="Berkshire Hathaway: Letters to Shareholders 1965-2024 by Warren E. Buffett" width="314" height="471">
 					<span class="book-caption">Berkshire Hathaway: Letters to Shareholders 1965&ndash;2024<span class="book-author">Warren E. Buffett</span></span>
 				</a>
 			</li>
 			<li>
 				<a href="https://www.fooledbyrandomness.com/" target="_blank" rel="noopener" title="Fooled by Randomness — Nassim Nicholas Taleb">
-					<img src="img/books/fooled-by-randomness.jpg" alt="Fooled by Randomness by Nassim Nicholas Taleb">
+					<img src="/img/books/fooled-by-randomness.jpg" alt="Fooled by Randomness by Nassim Nicholas Taleb" width="267" height="400">
 					<span class="book-caption">Fooled by Randomness<span class="book-author">Nassim Nicholas Taleb</span></span>
 				</a>
 			</li>
@@ -243,9 +247,11 @@
 			})();
 		</script>
 
+		</div>
+
 		<footer class="site-footer">
-			<span>&copy; 2026 Paolo Don&agrave;</span>
-			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
+			<span>&copy; 2027 Paolo Don&agrave;</span>
+			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="/feed.xml">RSS</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
 		</footer>
 	</main>
 	<script src="/js/external-links.js" defer></script>

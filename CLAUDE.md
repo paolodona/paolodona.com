@@ -26,7 +26,9 @@ llms.txt                ⚙ generated (LLM site index)
 llms-full.txt           ⚙ generated (full corpus for LLM ingestion)
 css/custom.css          All styles
 js/lightbox.js          Lightbox for in-post images
-img/paolodona.png       Headshot — also used as favicon + OG image
+img/paolodona.png       Headshot
+img/og.png              Social preview image
+img/favicon-32.png      Favicon
 img/books/<slug>.jpg    Book covers for the bookshelf grid
 scripts/build-blog.mjs  Build script (gray-matter + marked)
 ```

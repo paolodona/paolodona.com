@@ -1,8 +1,43 @@
 /* paolodona.com — redesigned 2026 */
 
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/montserrat-400.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url('/fonts/montserrat-700.woff2') format('woff2');
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
+
+.skip-link {
+	position: absolute;
+	left: 12px;
+	top: -48px;
+	z-index: 20;
+	padding: 8px 12px;
+	background: #ffffff;
+	color: #1a1a1a;
+	border-bottom: none;
+}
+
+.skip-link:focus {
+	top: 12px;
+}
+
+#content:focus {
+	outline: none;
+}
 
 body {
 	margin: 0;
@@ -23,18 +58,18 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 
 a {
-	color: #529ECC;
+	color: #1f5f86;
 	text-decoration: none;
-	border-bottom: 1px solid rgba(82, 158, 204, 0.3);
+	border-bottom: 1px solid rgba(31, 95, 134, 0.35);
 	transition: color 0.15s ease, border-color 0.15s ease;
 }
 
 a:hover {
-	color: #f0a94d;
-	border-bottom-color: rgba(240, 169, 77, 0.5);
+	color: #8a4b08;
+	border-bottom-color: rgba(138, 75, 8, 0.5);
 }
 
-::selection { background: #529ECC; color: #ffffff; }
+::selection { background: #1f5f86; color: #ffffff; }
 
 h1, h2, h3, h4 {
 	font-family: 'Helvetica Neue', Arial, Helvetica, sans-serif;
@@ -102,11 +137,12 @@ hr {
 	flex: 0 0 auto;
 }
 
-.site-nav a:hover { color: #529ECC; }
+.site-nav a:hover { color: #1f5f86; }
 
 .site-nav a[aria-current="page"] {
-	color: #888;
+	color: #1a1a1a;
 	pointer-events: none;
+	border-bottom: 2px solid #1a1a1a;
 }
 
 @media (min-width: 480px) {
@@ -209,11 +245,11 @@ hr {
 	border-bottom: none;
 }
 
-.entry__title a:hover { color: #529ECC; }
+.entry__title a:hover { color: #1f5f86; }
 
 .entry__meta {
 	font-size: 14px;
-	color: #888;
+	color: #595959;
 	margin: 0 0 6px;
 	font-variant-numeric: tabular-nums;
 }
@@ -250,7 +286,7 @@ hr {
 .year-group { margin-bottom: 48px; }
 .year-group h2 {
 	font-size: 22px;
-	color: #888;
+	color: #595959;
 	font-weight: 700;
 	margin: 0 0 16px;
 	letter-spacing: 0;
@@ -322,7 +358,7 @@ hr {
 
 .book-grid .book-author {
 	display: block;
-	color: #888;
+	color: #595959;
 	font-size: 12px;
 	margin-top: 2px;
 }
@@ -337,14 +373,14 @@ hr {
 	padding: 0;
 	background: none;
 	border: none;
-	border-bottom: 1px solid #529ECC;
-	color: #529ECC;
+	border-bottom: 1px solid #1f5f86;
+	color: #1f5f86;
 	font: inherit;
 	font-size: 14px;
 	cursor: pointer;
 }
 
-.bookshelf-toggle:hover { color: #2c6c93; border-bottom-color: #2c6c93; }
+.bookshelf-toggle:hover { color: #8a4b08; border-bottom-color: #8a4b08; }
 
 /* Footer */
 .site-footer {
@@ -352,7 +388,7 @@ hr {
 	padding-top: 24px;
 	border-top: 1px solid #e5e5e5;
 	font-size: 14px;
-	color: #888;
+	color: #595959;
 	display: flex;
 	flex-wrap: wrap;
 	gap: 8px 20px;
@@ -360,11 +396,11 @@ hr {
 }
 
 .site-footer a {
-	color: #888;
+	color: #595959;
 	border-bottom: none;
 }
 
-.site-footer a:hover { color: #529ECC; }
+.site-footer a:hover { color: #1f5f86; }
 
 /* Blog post (rendered from markdown) */
 .post__title {
@@ -378,7 +414,7 @@ hr {
 
 .post__date {
 	font-size: 14px;
-	color: #888;
+	color: #595959;
 	margin: 0 0 32px;
 	font-variant-numeric: tabular-nums;
 }
@@ -386,6 +422,9 @@ hr {
 .post__body h2 { font-size: 24px; }
 .post__body h3 { font-size: 20px; }
 .post__body img { margin: 24px 0; border-radius: 4px; }
+.gallery img,
+.phones img,
+.charity-gallery img { margin: 0; }
 .post__body blockquote {
 	margin: 24px 0;
 	padding-left: 20px;
@@ -473,7 +512,7 @@ hr {
 .lightbox {
 	position: fixed;
 	inset: 0;
-	background: rgba(0, 0, 0, 0.92);
+	background: #000000;
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -527,7 +566,10 @@ hr {
 	bottom: 24px;
 	left: 50%;
 	transform: translateX(-50%);
-	color: rgba(255, 255, 255, 0.7);
+	color: #ffffff;
+	background: rgba(0, 0, 0, 0.7);
+	padding: 4px 10px;
+	border-radius: 999px;
 	font-size: 13px;
 	font-variant-numeric: tabular-nums;
 }
@@ -602,7 +644,7 @@ body.lightbox-open { overflow: hidden; }
 	font-size: 12px;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
-	color: #888;
+	color: #595959;
 	margin: 0 0 10px;
 }
 
@@ -627,7 +669,7 @@ body.lightbox-open { overflow: hidden; }
 	font-size: 18px;
 	line-height: 1.2;
 	font-weight: 700;
-	color: #888;
+	color: #595959;
 	margin: 0 0 14px;
 }
 
@@ -641,7 +683,7 @@ body.lightbox-open { overflow: hidden; }
 	border-bottom: none;
 }
 
-.route-card h2 a:hover { color: #529ECC; }
+.route-card h2 a:hover { color: #1f5f86; }
 
 .route-stats {
 	display: grid;
@@ -658,7 +700,7 @@ body.lightbox-open { overflow: hidden; }
 
 .route-stats dt {
 	font-size: 12px;
-	color: #888;
+	color: #595959;
 	text-transform: uppercase;
 	letter-spacing: 0.06em;
 	margin: 0 0 2px;
@@ -702,8 +744,8 @@ body.lightbox-open { overflow: hidden; }
 
 .route-card__link:hover,
 .route-action:hover {
-	border-color: #529ECC;
-	color: #529ECC;
+	border-color: #1f5f86;
+	color: #1f5f86;
 }
 
 .route-detail__summary {
@@ -846,7 +888,7 @@ body.lightbox-open { overflow: hidden; }
 }
 
 .address-item a:hover {
-	color: #529ECC;
+	color: #1f5f86;
 }
 
 .address-item p {
@@ -859,6 +901,33 @@ body.lightbox-open { overflow: hidden; }
 .route-back {
 	margin: 24px 0 0;
 	font-size: 15px;
+}
+
+.post-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 12px 24px;
+	margin-top: 40px;
+	font-size: 15px;
+}
+
+.project-shot {
+	display: block;
+	margin: 12px 0 0;
+	border-bottom: none;
+	max-width: 420px;
+}
+
+.project-shot img {
+	width: 100%;
+	height: auto;
+	border: 1px solid #e5e5e5;
+	border-radius: 6px;
+}
+
+.latest-writing {
+	margin-top: 8px;
 }
 
 @media (min-width: 640px) {
@@ -876,14 +945,15 @@ body.lightbox-open { overflow: hidden; }
 /* Phone screenshots side by side, uncropped */
 .phones {
 	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	gap: 8px;
-	margin: 32px 0;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 12px;
+	margin: 32px auto;
+	max-width: 640px;
 }
 
 .phones--two {
 	grid-template-columns: repeat(2, 1fr);
-	max-width: 440px;
+	max-width: 640px;
 	margin-left: auto;
 	margin-right: auto;
 }
