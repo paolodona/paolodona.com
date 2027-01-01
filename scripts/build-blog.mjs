@@ -36,7 +36,25 @@ const profile = {
 		{ label: 'Work email', url: 'mailto:paolo.dona@staycity.com', value: 'paolo.dona@staycity.com' },
 		{ label: 'Personal email', url: 'mailto:paolo.dona@gmail.com', value: 'paolo.dona@gmail.com' }
 	],
+	alternateName: 'Paolo Dona',
 	locations: ['Dublin, Ireland', 'Northern Italy'],
+	homeLocation: [
+		{
+			'@type': 'Place',
+			name: 'Dublin, Ireland',
+			address: { '@type': 'PostalAddress', addressLocality: 'Dublin', addressCountry: 'IE' }
+		},
+		{
+			'@type': 'Place',
+			name: 'Northern Italy',
+			address: { '@type': 'PostalAddress', addressCountry: 'IT' }
+		}
+	],
+	sameAs: [
+		'https://www.linkedin.com/in/paolodona',
+		'https://github.com/paolodona',
+		'https://www.crunchbase.com/person/paolo-dona'
+	],
 	interests: ['Artificial Intelligence', 'Automation', 'Software Engineering', 'Technology Leadership', 'Digital Transformation', 'Cycling'],
 	about: [
 		"I am the Chief Information Officer at Staycity Group, Europe's leading aparthotel operator, where I lead technology strategy and digital transformation across our European portfolio. In my career I've built, led, and learned from technology teams across software engineering, entrepreneurship, and executive leadership.",
@@ -91,6 +109,28 @@ const workHistory = [
 const education = [
 	{ institution: 'University of Padua', credential: "Master's degree in Computer Engineering", year: '2000' },
 	{ institution: 'Istituto Tecnico Industriale, Belluno', credential: 'Technical diploma in Electronics and Telecommunications', year: '1996' }
+];
+
+const appearances = [
+	{
+		name: 'Under one roof: unifying the guest experience',
+		kind: 'Talk',
+		event: 'Stripe Sessions 2026',
+		date: '2026-04-30',
+		location: 'San Francisco',
+		url: 'https://stripe.com/sessions/2026/under-one-roof-unifying',
+		notesUrl: `${SITE_URL}/blog/stripe-sessions-2026.html`,
+		summary: 'Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending.'
+	},
+	{
+		name: 'From pilot to production at scale',
+		kind: 'Podcast',
+		event: 'AI Lobby Talk',
+		date: '2025-12-19',
+		url: 'https://d3x.ai/podcast/paolo-staycity',
+		notesUrl: `${SITE_URL}/blog/ai-lobby-talk.html`,
+		summary: 'First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production.'
+	}
 ];
 
 function decodeHtml(value) {
@@ -181,6 +221,12 @@ ${profile.summary}
 
 ${profile.about.join('\n\n')}
 
+Paolo Donà is also written Paolo Dona. He lives between Dublin, Ireland, and Northern Italy.
+
+## Speaking and interviews
+
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
+
 ## Contact
 
 ${profile.contacts.map(c => `- ${c.label}: ${c.value || c.url}`).join('\n')}
@@ -204,6 +250,10 @@ ${item.summary}`).join('\n\n')}
 ## Education
 
 ${education.map(item => `- ${item.institution}: ${item.credential}, ${item.year}`).join('\n')}
+
+## Speaking and interviews
+
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
 `
 	},
 	{
@@ -335,9 +385,28 @@ function postNavHtml(slug) {
 	return parts.join('\n\t\t\t');
 }
 
-function postTemplate({ title, date, summary, body, slug, wordCount }) {
+function isoDate(value) {
+	if (!value) return '';
+	return value instanceof Date ? value.toISOString().slice(0, 10) : String(value);
+}
+
+function postPreview(post) {
+	const rel = post.image || '/img/og.png';
+	const filePath = join(root, rel.replace(/^\//, ''));
+	const size = existsSync(filePath) ? imageSize(filePath) : null;
+	return {
+		path: rel,
+		url: `${SITE_URL}${rel}`,
+		width: size?.width || 1200,
+		height: size?.height || 630
+	};
+}
+
+function postTemplate({ title, date, updated, summary, body, slug, wordCount, image }) {
 	const url = `${SITE_URL}/blog/${slug}.html`;
 	const desc = attrEscape(summary || '');
+	const preview = postPreview({ image });
+	const modified = updated || date;
 	const ld = {
 		'@context': 'https://schema.org',
 		'@graph': [
@@ -347,12 +416,12 @@ function postTemplate({ title, date, summary, body, slug, wordCount }) {
 				headline: title,
 				description: summary || '',
 				datePublished: date,
-				dateModified: date,
+				dateModified: modified,
 				author: { '@id': `${SITE_URL}/#paolo` },
 				publisher: { '@id': `${SITE_URL}/#paolo` },
 				mainEntityOfPage: { '@id': `${url}#webpage` },
 				url,
-				image: SITE_IMAGE,
+				image: preview.url,
 				inLanguage: 'en',
 				wordCount,
 				isPartOf: { '@id': `${SITE_URL}/blog.html#blog` }
@@ -364,7 +433,12 @@ function postTemplate({ title, date, summary, body, slug, wordCount }) {
 				name: `${title} — ${SITE_AUTHOR}`,
 				isPartOf: { '@id': `${SITE_URL}/#website` },
 				about: { '@id': `${url}#post` },
-				primaryImageOfPage: { '@id': `${SITE_IMAGE}#image` },
+				primaryImageOfPage: {
+					'@type': 'ImageObject',
+					url: preview.url,
+					width: preview.width,
+					height: preview.height
+				},
 				inLanguage: 'en'
 			},
 			{
@@ -386,26 +460,32 @@ function postTemplate({ title, date, summary, body, slug, wordCount }) {
 	<title>${title} — Paolo Don&agrave;</title>
 	<meta name="author" content="Paolo Don&agrave;">
 	<meta name="description" content="${desc}">
+	<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 	<link rel="canonical" href="${url}">
 	<meta property="og:type" content="article">
 	<meta property="og:site_name" content="Paolo Don&agrave;">
 	<meta property="og:title" content="${attrEscape(title)}">
 	<meta property="og:description" content="${desc}">
 	<meta property="og:url" content="${url}">
-	<meta property="og:image" content="${SITE_OG_IMAGE}">
+	<meta property="og:image" content="${preview.url}">
+	<meta property="og:image:width" content="${preview.width}">
+	<meta property="og:image:height" content="${preview.height}">
+	<meta property="og:image:alt" content="${attrEscape(title)}">
 	<meta property="article:author" content="Paolo Don&agrave;">
 	<meta property="article:published_time" content="${date}">
+	<meta property="article:modified_time" content="${modified}">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="${attrEscape(title)}">
 	<meta name="twitter:description" content="${desc}">
-	<meta name="twitter:image" content="${SITE_OG_IMAGE}">
+	<meta name="twitter:image" content="${preview.url}">
+	<meta name="twitter:image:alt" content="${attrEscape(title)}">
 	<link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
 	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 	<link rel="alternate" type="application/rss+xml" title="Paolo Don&agrave; — Blog" href="/feed.xml">
 	<link rel="alternate" type="text/markdown" title="${attrEscape(title)} — Markdown" href="/blog/${slug}.html.md">
 	<link rel="preload" href="/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="/css/custom.css?v=3">
+	<link rel="stylesheet" href="/css/custom.css?v=4">
 	<script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 	</script>
@@ -418,6 +498,8 @@ ${JSON.stringify(ld, null, 2)}
 			<link itemprop="mainEntityOfPage" href="${url}">
 			<h1 class="post__title" itemprop="headline">${title}</h1>
 			<p class="post__date"><time datetime="${date}" itemprop="datePublished">${formatHumanDate(date)}</time></p>
+			<meta itemprop="dateModified" content="${modified}">
+			<meta itemprop="image" content="${preview.url}">
 			<div class="post__body" itemprop="articleBody">
 ${body}
 			</div>
@@ -439,12 +521,11 @@ const posts = files.map(file => {
 	const raw = readFileSync(join(postsDir, file), 'utf8');
 	const { data, content } = matter(raw);
 	const slug = data.slug || file.replace(/\.md$/, '');
-	const date = data.date instanceof Date
-		? data.date.toISOString().slice(0, 10)
-		: String(data.date);
+	const date = isoDate(data.date);
+	const updated = isoDate(data.updated) || date;
 	const body = enhanceImages(marked.parse(content));
 	const wordCount = content.split(/\s+/).filter(Boolean).length;
-	return { slug, title: data.title, date, summary: data.summary || '', body, markdown: content.trim(), wordCount };
+	return { slug, title: data.title, date, updated, image: data.image || '', summary: data.summary || '', body, markdown: content.trim(), wordCount };
 });
 
 posts.sort((a, b) => b.date.localeCompare(a.date));
@@ -456,7 +537,9 @@ for (const post of posts) {
 
 - URL: ${SITE_URL}/blog/${post.slug}.html
 - Published: ${formatHumanDate(post.date)} (${post.date})
+- Updated: ${post.updated}
 - Summary: ${post.summary}
+- Preview image: ${postPreview(post).url}
 
 ${post.markdown}
 `);
@@ -524,7 +607,7 @@ function gitLastmod(relPath) {
 }
 const pageSource = p => (p.path === '/' ? 'index.html' : p.path.slice(1));
 const pageLastmod = new Map(STATIC_PAGES.map(p => [p.path, gitLastmod(pageSource(p))]));
-const siteLastmod = [...pageLastmod.values(), ...posts.map(p => p.date)].sort().pop();
+const siteLastmod = [...pageLastmod.values(), ...posts.map(p => p.updated || p.date)].sort().pop();
 const siteJson = {
 	'@context': 'https://schema.org',
 	'@type': 'WebSite',
@@ -540,8 +623,15 @@ const siteJson = {
 		'@id': `${SITE_URL}/#paolo`,
 		...profile,
 		email: profile.contacts.filter(c => c.value).map(c => c.value),
-		sameAs: [...profile.contacts.filter(c => c.label === 'LinkedIn').map(c => c.url), 'https://github.com/paolodona'],
 		knowsAbout: [...profile.interests.filter(i => i !== 'Cycling'), 'Hospitality Technology', 'AI Agents', 'Model Context Protocol (MCP)', 'Payments Infrastructure', 'Property Management Systems', 'Cycling'],
+		subjectOf: appearances.map(item => ({
+			'@type': item.kind === 'Podcast' ? 'PodcastEpisode' : 'Event',
+			name: item.name,
+			url: item.url,
+			...(item.date ? (item.kind === 'Podcast' ? { datePublished: item.date } : { startDate: item.date }) : {}),
+			...(item.location ? { location: { '@type': 'Place', name: item.location } } : {}),
+			description: item.summary
+		})),
 		hasOccupation: {
 			'@type': 'Occupation',
 			name: profile.jobTitle,
@@ -557,6 +647,7 @@ const siteJson = {
 	})),
 	workHistory,
 	education,
+	appearances,
 	sideProjects,
 	books,
 	blogPosts: posts.map(post => ({
@@ -564,7 +655,9 @@ const siteJson = {
 		url: `${SITE_URL}/blog/${post.slug}.html`,
 		markdownUrl: `${SITE_URL}/blog/${post.slug}.html.md`,
 		datePublished: post.date,
+		dateModified: post.updated,
 		summary: post.summary,
+		image: postPreview(post).url,
 		wordCount: post.wordCount
 	})),
 	feeds: {
@@ -582,7 +675,7 @@ console.log('wrote site.json');
 // are advertised via <link rel=alternate>, robots.txt and llms.txt instead.
 const sitemapEntries = [
 	...STATIC_PAGES.map(p => ({ loc: `${SITE_URL}${p.path}`, lastmod: pageLastmod.get(p.path) })),
-	...posts.map(p => ({ loc: `${SITE_URL}/blog/${p.slug}.html`, lastmod: p.date }))
+	...posts.map(p => ({ loc: `${SITE_URL}/blog/${p.slug}.html`, lastmod: p.updated || p.date }))
 ];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -606,6 +699,7 @@ const rssItems = posts.map(p => {
 			<guid isPermaLink="true">${xmlEscape(url)}</guid>
 			<pubDate>${pubDate}</pubDate>
 			<description>${xmlEscape(p.summary)}</description>
+			<enclosure url="${xmlEscape(postPreview(p).url)}" type="${postPreview(p).path.endsWith('.png') ? 'image/png' : 'image/jpeg'}" />
 		</item>`;
 }).join('\n');
 const feed = `<?xml version="1.0" encoding="UTF-8"?>
@@ -629,7 +723,7 @@ const llms = `# Paolo Donà
 
 > ${profile.summary}
 
-Personal website of Paolo Donà (${SITE_URL}). The site is static HTML, with Markdown mirrors and a structured JSON corpus for AI agents. Canonical structured data uses Schema.org JSON-LD and references Paolo as ${SITE_URL}/#paolo.
+Personal website of Paolo Donà (${SITE_URL}), also written Paolo Dona. Chief Information Officer at Staycity Group. Based between Dublin, Ireland, and Northern Italy. The site is static HTML, with Markdown mirrors and a structured JSON corpus for AI agents. Canonical structured data uses Schema.org JSON-LD and references Paolo as ${SITE_URL}/#paolo.
 
 ## Core Pages
 
@@ -641,6 +735,10 @@ ${STATIC_PAGES.map(page => `- [${page.title}](${SITE_URL}${page.markdownPath}): 
 - [Full LLM corpus](${SITE_URL}/llms-full.txt): Full Markdown text of the public site and blog posts.
 - [Sitemap](${SITE_URL}/sitemap.xml): XML sitemap for crawl discovery.
 - [RSS feed](${SITE_URL}/feed.xml): Blog feed.
+
+## Speaking and interviews
+
+${appearances.map(item => `- [${item.name}](${item.url}): ${item.summary}${item.notesUrl ? ` Notes: ${item.notesUrl}` : ''}`).join('\n')}
 
 ## Blog Posts
 
@@ -681,7 +779,9 @@ ${posts.map(p => `### ${p.title}
 - URL: ${SITE_URL}/blog/${p.slug}.html
 - Markdown: ${SITE_URL}/blog/${p.slug}.html.md
 - Published: ${formatHumanDate(p.date)} (${p.date})
+- Updated: ${p.updated}
 - Summary: ${p.summary}
+- Preview image: ${postPreview(p).url}
 
 ${p.markdown}
 

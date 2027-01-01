@@ -2,7 +2,9 @@
 
 - URL: https://paolodona.com/blog/handpan-trainer.html
 - Published: 1st January 2027 (2027-01-01)
+- Updated: 2027-01-01
 - Summary: I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.
+- Preview image: https://paolodona.com/img/og/handpan-trainer.jpg
 
 For Christmas I bought my wife Francesca a handpan: the steel drum that looks like a flying saucer and sounds lovely even when you have no idea what you are doing.
 

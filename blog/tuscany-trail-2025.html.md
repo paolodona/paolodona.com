@@ -2,7 +2,9 @@
 
 - URL: https://paolodona.com/blog/tuscany-trail-2025.html
 - Published: 22nd December 2026 (2026-12-22)
+- Updated: 2027-01-01
 - Summary: Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.
+- Preview image: https://paolodona.com/img/og/tuscany-trail-2025.jpg
 
 Three friends, four days, 458 km of gravel and 6,670 metres of climbing: that was our [Tuscany Trail](https://tuscanytrail.it/) 2025, or, as I titled the video, "Two Old Bulls and a Buck".
 

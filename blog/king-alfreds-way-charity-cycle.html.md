@@ -2,7 +2,9 @@
 
 - URL: https://paolodona.com/blog/king-alfreds-way-charity-cycle.html
 - Published: 24th May 2026 (2026-05-24)
+- Updated: 2027-01-01
 - Summary: In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
+- Preview image: https://paolodona.com/img/og/king-alfreds-way-charity-cycle.jpg
 
 From 3-5 June 2026, I rode King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
 

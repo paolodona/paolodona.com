@@ -21,6 +21,13 @@ My background blends deep technical expertise with commercial acumen. I'm as com
 
 Outside of work I'm a keen cyclist across road, gravel, and MTB, and I divide my time between Ireland and Northern Italy.
 
+Paolo Donà is also written Paolo Dona. He lives between Dublin, Ireland, and Northern Italy.
+
+## Speaking and interviews
+
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending. Notes: https://paolodona.com/blog/stripe-sessions-2026.html
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production. Notes: https://paolodona.com/blog/ai-lobby-talk.html
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/paolodona
@@ -83,6 +90,11 @@ Software developer and analyst roles at Archeometra and Supernet S.p.A., working
 
 - University of Padua: Master's degree in Computer Engineering, 2000
 - Istituto Tecnico Industriale, Belluno: Technical diploma in Electronics and Telecommunications, 1996
+
+## Speaking and interviews
+
+- [Under one roof: unifying the guest experience](https://stripe.com/sessions/2026/under-one-roof-unifying): Talk at Stripe Sessions 2026 in San Francisco on unifying Staycity Group payments across booking, check-in, and on-property spending. Notes: https://paolodona.com/blog/stripe-sessions-2026.html
+- [From pilot to production at scale](https://d3x.ai/podcast/paolo-staycity): First episode of AI Lobby Talk, recorded with Jason Noronha at the Wilde aparthotel in Vienna, on moving AI at Staycity Group from pilots into production. Notes: https://paolodona.com/blog/ai-lobby-talk.html
 
 ---
 
@@ -163,11 +175,12 @@ Occasional notes by Paolo Donà on technology, leadership, AI, and life.
 - [A handpan for Francesca, and an app to learn it in 30 minutes](https://paolodona.com/blog/handpan-trainer.html): I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.
 - [Tuscany Trail 2025: two old bulls and a buck](https://paolodona.com/blog/tuscany-trail-2025.html): Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.
 - [I rebuilt my heating app in a day and a half](https://paolodona.com/blog/rebuilding-my-heating-app.html): My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.
-- [ZibZib, a game that teaches kids to explain themselves](https://paolodona.com/blog/zibzib.html): I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
+- [ZibZib, a game that teaches kids to explain themselves](https://paolodona.com/blog/zibzib.html): ZibZib is a speaking game I built for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
 - [Cycling King Alfred's Way for Focus Ireland and Crisis](https://paolodona.com/blog/king-alfreds-way-charity-cycle.html): In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
 - [Talking to Oracle OPERA in plain English](https://paolodona.com/blog/opera-mcp.html): I built an MCP server that puts Oracle OPERA Cloud — one of the most quintessentially "old-style enterprise" systems in hospitality — behind a Claude prompt. Here is what changed when our team stopped clicking and started asking.
 - [Speaking at Stripe Sessions 2026 in San Francisco](https://paolodona.com/blog/stripe-sessions-2026.html): Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.
-- [Borrowing expertise: a 30-property Booking.com merchandising audit](https://paolodona.com/blog/merchandising-audit.html): I am not a revenue manager and I am not a copywriter. Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit grounded in pricing theory, behavioural psychology and a real side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
+- [Borrowing expertise: a 30-property Booking.com merchandising audit](https://paolodona.com/blog/merchandising-audit.html): Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit for Staycity Group, grounded in pricing theory, behavioural psychology and a side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
+- [From pilot to production at scale](https://paolodona.com/blog/ai-lobby-talk.html): I was the first guest on AI Lobby Talk, the D3x podcast hosted by Jason Noronha. We recorded it at the Wilde aparthotel in Vienna and talked about moving AI at Staycity Group from pilots into production.
 
 ---
 
@@ -178,7 +191,9 @@ Occasional notes by Paolo Donà on technology, leadership, AI, and life.
 - URL: https://paolodona.com/blog/handpan-trainer.html
 - Markdown: https://paolodona.com/blog/handpan-trainer.html.md
 - Published: 1st January 2027 (2027-01-01)
+- Updated: 2027-01-01
 - Summary: I bought my wife Francesca a handpan for Christmas, then built her an app to learn it. One prompt and a couple of quick iterations gave me a working beginner's trainer in about half an hour.
+- Preview image: https://paolodona.com/img/og/handpan-trainer.jpg
 
 For Christmas I bought my wife Francesca a handpan: the steel drum that looks like a flying saucer and sounds lovely even when you have no idea what you are doing.
 
@@ -216,7 +231,9 @@ Half an hour is less time than I would once have spent looking for an app that d
 - URL: https://paolodona.com/blog/tuscany-trail-2025.html
 - Markdown: https://paolodona.com/blog/tuscany-trail-2025.html.md
 - Published: 22nd December 2026 (2026-12-22)
+- Updated: 2027-01-01
 - Summary: Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.
+- Preview image: https://paolodona.com/img/og/tuscany-trail-2025.jpg
 
 Three friends, four days, 458 km of gravel and 6,670 metres of climbing: that was our [Tuscany Trail](https://tuscanytrail.it/) 2025, or, as I titled the video, "Two Old Bulls and a Buck".
 
@@ -255,7 +272,9 @@ AI didn't replace taste or humour, or knowing which moments mattered to the thre
 - URL: https://paolodona.com/blog/rebuilding-my-heating-app.html
 - Markdown: https://paolodona.com/blog/rebuilding-my-heating-app.html.md
 - Published: 15th December 2026 (2026-12-15)
+- Updated: 2027-01-01
 - Summary: My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.
+- Preview image: https://paolodona.com/img/og/rebuilding-my-heating-app.jpg
 
 My house in Italy has a Fantini Cosmi heating system: two gateways, 13 rooms, and a collection of thermostats, radiator valves and relays. The hardware does its job. The app that controls it, IntelliClima Plus, was driving me mad.
 
@@ -345,7 +364,9 @@ If there is an app you put up with every day, it may be a weekend's work to repl
 - URL: https://paolodona.com/blog/zibzib.html
 - Markdown: https://paolodona.com/blog/zibzib.html.md
 - Published: 5th November 2026 (2026-11-05)
-- Summary: I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
+- Updated: 2027-01-01
+- Summary: ZibZib is a speaking game I built for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
+- Preview image: https://paolodona.com/img/og/zibzib.jpg
 
 Try explaining how to get to the nearest bar to someone who has never seen a street. It is harder than it sounds. You have to set the scene, put things in the right order, connect one step to the next, and resist the urge to say "the thing over there". Most adults I work with still struggle with this, and it is arguably the most useful skill in any job.
 
@@ -397,7 +418,9 @@ It is built for my family, so it is rough in places, but you are welcome to try 
 - URL: https://paolodona.com/blog/king-alfreds-way-charity-cycle.html
 - Markdown: https://paolodona.com/blog/king-alfreds-way-charity-cycle.html.md
 - Published: 24th May 2026 (2026-05-24)
+- Updated: 2027-01-01
 - Summary: In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.
+- Preview image: https://paolodona.com/img/og/king-alfreds-way-charity-cycle.jpg
 
 From 3-5 June 2026, I rode King Alfred's Way with a group of Staycity colleagues: a long circular gravel route starting and finishing in Winchester.
 
@@ -443,7 +466,9 @@ Thank you for your support.
 - URL: https://paolodona.com/blog/opera-mcp.html
 - Markdown: https://paolodona.com/blog/opera-mcp.html.md
 - Published: 1st May 2026 (2026-05-01)
+- Updated: 2027-01-01
 - Summary: I built an MCP server that puts Oracle OPERA Cloud — one of the most quintessentially "old-style enterprise" systems in hospitality — behind a Claude prompt. Here is what changed when our team stopped clicking and started asking.
+- Preview image: https://paolodona.com/img/og.png
 
 If you have ever worked anywhere near a hotel, you know **Oracle OPERA**. It is the property management system that runs a huge slice of the world's hospitality industry, including all 41 of our properties at Staycity Group. It is powerful, it is comprehensive, and it is also a textbook "old-style enterprise system": dense screens, deeply nested menus, two API generations layered on top of each other (the legacy OWS SOAP services and the modern OHIP REST APIs), and a learning curve that traditionally takes new analysts months to climb.
 
@@ -511,7 +536,9 @@ If you operate any large enterprise system and you are wondering whether this ap
 - URL: https://paolodona.com/blog/stripe-sessions-2026.html
 - Markdown: https://paolodona.com/blog/stripe-sessions-2026.html.md
 - Published: 30th April 2026 (2026-04-30)
+- Updated: 2027-01-01
 - Summary: Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.
+- Preview image: https://paolodona.com/img/og/stripe-sessions-2026.jpg
 
 <div class="gallery">
 	<a class="gallery__hero" href="/img/blog/stripe-sessions-2026/1.jpg" data-lightbox>
@@ -530,7 +557,7 @@ If you operate any large enterprise system and you are wondering whether this ap
 	</div>
 </div>
 
-On 30 April 2026 I had the pleasure of speaking at **Stripe Sessions** in San Francisco, in a breakout titled *"Under one roof: unifying the guest experience"*, alongside [James Lemon](https://www.linkedin.com/in/james-lemon/) (Global GTM Lead, Hospitality and Travel at Stripe) and [Peter Hammer](https://www.linkedin.com/in/peterfhammer/) (Managing Director, Global Travel and Hospitality Industry Lead at Slalom).
+On 30 April 2026 I had the pleasure of speaking at **Stripe Sessions** in San Francisco, in a breakout titled *"Under one roof: unifying the guest experience"*, alongside [James Lemon](https://www.linkedin.com/in/james-lemon/) (Global GTM Lead, Hospitality and Travel at Stripe) and [Peter Hammer](https://www.linkedin.com/in/peterfhammer/) (Managing Director, Global Travel and Hospitality Industry Lead at Slalom). The session page and transcript are on [Stripe Sessions](https://stripe.com/sessions/2026/under-one-roof-unifying).
 
 The premise of the session was simple: **guests don't think in channels**. They book online, check in at a kiosk, order room service from their phone, and expect it all to feel like one experience. Yet on the operator side that one experience is normally stitched together from a dozen different systems — each with its own payment provider, its own reconciliation quirks, and its own way of breaking on a Saturday night.
 
@@ -561,9 +588,11 @@ Big thanks to James Lemon and Peter Hammer for being such generous co-panellists
 - URL: https://paolodona.com/blog/merchandising-audit.html
 - Markdown: https://paolodona.com/blog/merchandising-audit.html.md
 - Published: 27th February 2026 (2026-02-27)
-- Summary: I am not a revenue manager and I am not a copywriter. Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit grounded in pricing theory, behavioural psychology and a real side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
+- Updated: 2027-01-01
+- Summary: Over a long weekend, with Claude Code as a collaborator, I produced a 30-property Booking.com merchandising audit for Staycity Group, grounded in pricing theory, behavioural psychology and a side-by-side comparison against competitors. A note on what changes when domain knowledge stops being the bottleneck.
+- Preview image: https://paolodona.com/img/og/merchandising-audit.jpg
 
-I am not a revenue manager. I am not a copywriter. I have never sat in a Booking.com extranet for a living, and the last time I read a paper on choice architecture I was probably procrastinating on something else. And yet, over a long weekend, I produced a 30-property merchandising audit of our entire Booking.com estate that reads like it came from a specialist agency — with a pricing-psychology rationale for every recommendation, a behavioural-economics gloss on rate plan structure, and a hotel-by-hotel comparison against the actual competitive set Booking.com puts us against.
+I am not a revenue manager. I am not a copywriter. I have never sat in a Booking.com extranet for a living, and the last time I read a paper on choice architecture I was probably procrastinating on something else. And yet, over a long weekend, I produced a 30-property merchandising audit of Staycity Group's entire Booking.com estate that reads like it came from a specialist agency — with a pricing-psychology rationale for every recommendation, a behavioural-economics gloss on rate plan structure, and a hotel-by-hotel comparison against the actual competitive set Booking.com puts us against.
 
 I want to talk about *how* that happened, because I think it is the most important pattern I have seen in my career. It is not that I am cleverer than I was a year ago. It is that, for a smart and curious engineer, **domain knowledge is no longer the moat**. Claude Code, used well, will happily borrow expertise it does not have and apply it to data you supply, faster and more rigorously than most humans would. The bottleneck moves from "do I know this field?" to "do I know how to ask, and do I have the curiosity to keep pulling threads?"
 
@@ -634,5 +663,42 @@ Which puts me in an awkward and energising position. The work that used to requi
 If you are an engineer reading this and you have been holding back from a domain because "I don't know enough about it yet" — try the experiment. Pick the domain. Pick a real dataset. Pick the most expert-sounding question you can think of. Spend an afternoon decomposing it into specialists, give each specialist the data it needs, and force them to produce concrete, actionable, citable output. Then read what comes back.
 
 I think you will find, as I did, that the moat you were respecting is mostly drawn on the map.
+
+---
+
+### From pilot to production at scale
+
+- URL: https://paolodona.com/blog/ai-lobby-talk.html
+- Markdown: https://paolodona.com/blog/ai-lobby-talk.html.md
+- Published: 19th December 2025 (2025-12-19)
+- Updated: 2025-12-19
+- Summary: I was the first guest on AI Lobby Talk, the D3x podcast hosted by Jason Noronha. We recorded it at the Wilde aparthotel in Vienna and talked about moving AI at Staycity Group from pilots into production.
+- Preview image: https://paolodona.com/img/og/ai-lobby-talk.jpg
+
+On 19 December 2025, D3x released the first episode of **AI Lobby Talk**, a series of conversations with hotel leaders about putting AI to work. I was the guest. Jason Noronha came to the new Wilde aparthotel in Vienna, and we recorded it there.
+
+You can watch it on [YouTube](https://www.youtube.com/watch?v=3sc5hthTc1Q), listen on [Spotify](https://open.spotify.com/episode/0gwxeAr7icCp2L35DcZ6rr), or read the transcript on the [episode page](https://d3x.ai/podcast/paolo-staycity).
+
+<div class="video">
+	<iframe src="https://www.youtube-nocookie.com/embed/3sc5hthTc1Q" title="From pilot to production at scale: Paolo Don&agrave; on AI Lobby Talk" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+## Why I said yes
+
+Most of what I hear about AI in hospitality is still a slide. Jason wanted the opposite: a conversation in the building, about what we had actually put into production. We started this work about two years earlier, around the release of GPT-4. At the time it was not obvious that the cost would fall, or that a hotel group could run these tools for real. We placed a few small bets. Guest communication was one of them, and by the time we recorded it had moved past a pilot.
+
+I said yes because the useful lessons are operational. A committee and a long vendor search often exist so that nobody owns the failure. We would rather try something, put a number on it, and stop if the result does not hold up.
+
+## What I wanted people to take away
+
+Hospitality is behind other industries in running AI in live operations. Closing some of that gap is part of my job. It does not mean every problem needs the same tool. Forecasting housekeeping cost is a machine-learning problem. A guest writing in their own language is a different problem, and it needs a person in the loop until the answers are reliable.
+
+We prefer to buy software from people who build it for a living, and we insist that it connects to the systems we already run, including the property management system and the ticketing system. We build when the process is specific to us, as we did with the booking engine for direct sales.
+
+The harder change is cultural. We gave knowledge workers paid ChatGPT licences because curious people were already using the tools on their own. We also created a role to look after the AI systems, so the people who used to answer routine questions now manage the knowledge, the review, and the performance. As Staycity grows, the aim is to do more without growing the team in a straight line with the number of hotels.
+
+Two things worry me more than the technology itself. Scams are getting more convincing, so cybersecurity training has to keep up. And the tools are moving faster than the habits of a company our size. The useful question for each team is which tasks, and which decisions, can be handed over, with a person still accountable for the result.
+
+Thanks to Jason and the D3x team for the conversation, and for recording it in Vienna rather than on a conference stage.
 
 ---

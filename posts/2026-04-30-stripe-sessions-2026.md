@@ -1,6 +1,8 @@
 ---
 title: Speaking at Stripe Sessions 2026 in San Francisco
 date: 2026-04-30
+updated: 2027-01-01
+image: /img/og/stripe-sessions-2026.jpg
 slug: stripe-sessions-2026
 summary: Sharing the blueprint we used at Staycity Group to unify our multi-channel payment infrastructure on stage at Stripe Sessions 2026 in San Francisco.
 ---
@@ -22,7 +24,7 @@ summary: Sharing the blueprint we used at Staycity Group to unify our multi-chan
 	</div>
 </div>
 
-On 30 April 2026 I had the pleasure of speaking at **Stripe Sessions** in San Francisco, in a breakout titled *"Under one roof: unifying the guest experience"*, alongside [James Lemon](https://www.linkedin.com/in/james-lemon/) (Global GTM Lead, Hospitality and Travel at Stripe) and [Peter Hammer](https://www.linkedin.com/in/peterfhammer/) (Managing Director, Global Travel and Hospitality Industry Lead at Slalom).
+On 30 April 2026 I had the pleasure of speaking at **Stripe Sessions** in San Francisco, in a breakout titled *"Under one roof: unifying the guest experience"*, alongside [James Lemon](https://www.linkedin.com/in/james-lemon/) (Global GTM Lead, Hospitality and Travel at Stripe) and [Peter Hammer](https://www.linkedin.com/in/peterfhammer/) (Managing Director, Global Travel and Hospitality Industry Lead at Slalom). The session page and transcript are on [Stripe Sessions](https://stripe.com/sessions/2026/under-one-roof-unifying).
 
 The premise of the session was simple: **guests don't think in channels**. They book online, check in at a kiosk, order room service from their phone, and expect it all to feel like one experience. Yet on the operator side that one experience is normally stitched together from a dozen different systems — each with its own payment provider, its own reconciliation quirks, and its own way of breaking on a Saturday night.
 
