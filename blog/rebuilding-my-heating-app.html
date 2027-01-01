@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>I rebuilt my heating app in a day and a half — Paolo Don&agrave;</title>
+	<meta name="author" content="Paolo Don&agrave;">
+	<meta name="description" content="My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.">
+	<link rel="canonical" href="https://paolodona.com/blog/rebuilding-my-heating-app.html">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Paolo Don&agrave;">
+	<meta property="og:title" content="I rebuilt my heating app in a day and a half">
+	<meta property="og:description" content="My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.">
+	<meta property="og:url" content="https://paolodona.com/blog/rebuilding-my-heating-app.html">
+	<meta property="og:image" content="https://paolodona.com/img/paolodona.png">
+	<meta property="article:author" content="Paolo Don&agrave;">
+	<meta property="article:published_time" content="2027-01-01">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="I rebuilt my heating app in a day and a half">
+	<meta name="twitter:description" content="My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.">
+	<meta name="twitter:image" content="https://paolodona.com/img/paolodona.png">
+	<link rel="shortcut icon" href="/img/paolodona.png">
+	<link rel="alternate" type="application/rss+xml" title="Paolo Don&agrave; — Blog" href="/feed.xml">
+	<link rel="alternate" type="text/markdown" title="I rebuilt my heating app in a day and a half — Markdown" href="/blog/rebuilding-my-heating-app.html.md">
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/css/custom.css">
+	<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://paolodona.com/blog/rebuilding-my-heating-app.html#post",
+      "headline": "I rebuilt my heating app in a day and a half",
+      "description": "My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://paolodona.com/#paolo"
+      },
+      "publisher": {
+        "@id": "https://paolodona.com/#paolo"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://paolodona.com/blog/rebuilding-my-heating-app.html#webpage"
+      },
+      "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",
+      "image": "https://paolodona.com/img/paolodona.png",
+      "inLanguage": "en",
+      "wordCount": 883,
+      "isPartOf": {
+        "@id": "https://paolodona.com/blog.html#blog"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://paolodona.com/blog/rebuilding-my-heating-app.html#webpage",
+      "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",
+      "name": "I rebuilt my heating app in a day and a half — Paolo Donà",
+      "isPartOf": {
+        "@id": "https://paolodona.com/#website"
+      },
+      "about": {
+        "@id": "https://paolodona.com/blog/rebuilding-my-heating-app.html#post"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://paolodona.com/img/paolodona.png#image"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://paolodona.com/blog/rebuilding-my-heating-app.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://paolodona.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://paolodona.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "I rebuilt my heating app in a day and a half",
+          "item": "https://paolodona.com/blog/rebuilding-my-heating-app.html"
+        }
+      ]
+    }
+  ]
+}
+	</script>
+</head>
+<body>
+	<main class="page">
+		<nav class="site-nav" aria-label="Primary">
+			<a href="/">About</a>
+			<a href="/work.html">Work</a>
+			<a href="/side-projects.html">Side Projects</a>
+			<a href="/bookshelf.html">Bookshelf</a>
+			<a href="/blog.html">Blog</a>
+		</nav>
+
+		<article itemscope itemtype="https://schema.org/BlogPosting">
+			<meta itemprop="author" content="Paolo Don&agrave;">
+			<link itemprop="mainEntityOfPage" href="https://paolodona.com/blog/rebuilding-my-heating-app.html">
+			<h1 class="post__title" itemprop="headline">I rebuilt my heating app in a day and a half</h1>
+			<p class="post__date"><time datetime="2027-01-01" itemprop="datePublished">1st January 2027</time></p>
+			<div class="post__body" itemprop="articleBody">
+<p>My house in Italy has a Fantini Cosmi heating system: two gateways, 13 rooms, and a collection of thermostats, radiator valves and relays. The hardware does its job. The app that controls it, IntelliClima Plus, was driving me mad.</p>
+<p>So one Saturday afternoon in December I started building my own. By Sunday evening I was using it to run the house.</p>
+<h2>What was wrong</h2>
+<ul>
+<li><strong>It was slow.</strong> A spinner on every room screen, and editing a weekly schedule meant waiting at almost every step.</li>
+<li><strong>It never told me anything.</strong> A flat battery or a thermostat that had dropped off the radio stayed invisible until I went looking, or until a room was cold.</li>
+<li><strong>No intelligence.</strong> It had all the readings, but it did nothing to spot an open window, a stuck valve or a room at risk of mould.</li>
+<li><strong>It exposed the wiring.</strong> I had to remember which gateway a room was on. I think in rooms, not gateways.</li>
+</ul>
+<div class="phones phones--two gallery">
+    <a href="/img/blog/heating-app/house.png" data-lightbox><img src="/img/blog/heating-app/house.png" alt="Home screen of the new app: a single list of rooms with temperature, humidity and heating status"></a>
+    <a href="/img/blog/heating-app/room.png" data-lightbox><img src="/img/blog/heating-app/room.png" alt="A room screen with the current temperature, two alerts, mode buttons, boost, pause and today's schedule"></a>
+</div>
+
+<p><em>The screenshots here come from the app&#39;s demo mode, with made-up data and problems.</em></p>
+<h2>Reverse engineering the app</h2>
+<p>There is no public API, so I started with the Android app itself. It turned out to be a web app in a native wrapper (Cordova and AngularJS), which means that once you unpack it, the logic is sitting there in readable JavaScript.</p>
+<p>I worked with Claude Code to go through it and write down how login works, which calls read the state of the house, and how commands are built. A command is just ten hexadecimal characters. &quot;Set this zone to 21.5 degrees&quot; looks like this:</p>
+<pre><code>0C 15 05 0 0 3 0
+│  │  │    │ └ zone 3
+│  │  │    └── season (0 = winter)
+│  │  └─────── 5 tenths
+│  └────────── 21 degrees
+└───────────── set temperature
+</code></pre>
+<h2>Checking it against the real house</h2>
+<p>Reading code only gets you a theory. To test it, I changed things in the official app while a small script watched what changed on the server. Then I sent my own commands, one room at a time, reading the result back and restoring the original setting afterwards.</p>
+<p>The cloud reflected each of my commands within about two seconds. The slowness I had been putting up with was mostly in the app.</p>
+<p>It also turned up a real fault. The gym thermostat had lost radio contact. The official app did record it, as an alarm against &quot;Actuator 8&quot; on a screen I had no reason to open.</p>
+<h2>Building it overnight</h2>
+<p>Before writing any code we wrote a spec: my list of complaints, and what the app should do about each one. I also clicked through a mock-up until it felt right.</p>
+<p>Then, on Saturday night, I let Claude Code build it unattended while I slept. To keep it well away from my boiler, it first built a simulator of the Fantini cloud, with fake gateways, a thermal model of the rooms and faults it could inject. Everything was developed and tested against that.</p>
+<p>In the morning there was a working app, over a thousand passing tests, and an honest report listing what had not been proven on real hardware, including one end-to-end test that had failed. On Sunday I connected it to the real system, fixed what I found, and deployed it to my own server.</p>
+<h2>What it does now</h2>
+<p>It is a web app that installs on the phone like any other. My server keeps in touch with the Fantini cloud, so screens open straight from cached data and commands run in the background. The heating hardware is untouched.</p>
+<ul>
+<li><strong>One list of rooms</strong>, with no mention of gateways.</li>
+<li><strong>One-tap boost and pause</strong>, and a schedule editor that saves in the background.</li>
+<li><strong>Push notifications</strong> only for things I can act on.</li>
+<li><strong>Anomaly detection</strong>: low batteries, lost radio contact, a gateway offline, a valve that is stuck or leaking, a room that cannot reach its target, an open window while the heating is on.</li>
+<li><strong>Mould risk</strong> from temperature and humidity history, with a suggested change to the schedule.</li>
+</ul>
+<div class="phones gallery">
+    <a href="/img/blog/heating-app/alerts.png" data-lightbox><img src="/img/blog/heating-app/alerts.png" alt="Alerts screen: gateway offline, stuck valve, low batteries, open window and mould risk"></a>
+    <a href="/img/blog/heating-app/schedule.png" data-lightbox><img src="/img/blog/heating-app/schedule.png" alt="Schedule editor with comfort periods for one room"></a>
+    <a href="/img/blog/heating-app/insights.png" data-lightbox><img src="/img/blog/heating-app/insights.png" alt="Insights screen with a schedule suggestion and mould risk by room"></a>
+</div>
+
+<h2>What this changes</h2>
+<p>A few years ago this would have been a project of weeks or months, and for one household I would never have started it. I would have kept grumbling at the spinner.</p>
+<p>My part was knowing what annoyed me, deciding how it should work, and checking it against the real house. Claude Code did the typing. That division of labour makes a lot of software worth building that was not before, including software for an audience of one.</p>
+<p>If there is an app you put up with every day, it may be a weekend&#39;s work to replace it.</p>
+
+			</div>
+		</article>
+
+		<footer class="site-footer">
+			<span>&copy; 2026 Paolo Don&agrave;</span>
+			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
+		</footer>
+	</main>
+	<script src="/js/external-links.js" defer></script>
+	<script src="/js/lightbox.js" defer></script>
+</body>
+</html>

@@ -2,6 +2,7 @@
 
 Occasional notes by Paolo Donà on technology, leadership, AI, and life.
 
+- [I rebuilt my heating app in a day and a half](https://paolodona.com/blog/rebuilding-my-heating-app.html): My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.
 - [Tuscany Trail 2025: two old bulls and a buck](https://paolodona.com/blog/tuscany-trail-2025.html): Three friends, four days and 458 km of gravel across Tuscany. Here is the adventure video, and how I used AI to turn 494 photos and clips into a 22-minute film.
 - [ZibZib, a game that teaches kids to explain themselves](https://paolodona.com/blog/zibzib.html): I built a speaking game for my ten-year-old. A very confused alien asks questions, you answer out loud, and you get better at explaining things clearly and finding the right word. Here is how it works and why I built it.
 - [Cycling King Alfred's Way for Focus Ireland and Crisis](https://paolodona.com/blog/king-alfreds-way-charity-cycle.html): In June I will ride King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.

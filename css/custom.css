@@ -872,3 +872,34 @@ body.lightbox-open { overflow: hidden; }
 		font-size: 32px;
 	}
 }
+
+/* Phone screenshots side by side, uncropped */
+.phones {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+	margin: 32px 0;
+}
+
+.phones--two {
+	grid-template-columns: repeat(2, 1fr);
+	max-width: 440px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.phones a {
+	display: block;
+	border: 1px solid #e5e5e5;
+	border-radius: 10px;
+	overflow: hidden;
+	cursor: zoom-in;
+}
+
+.phones img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	border-radius: 0;
+}

@@ -9,7 +9,7 @@
   "publisher": {
     "@id": "https://paolodona.com/#paolo"
   },
-  "dateModified": "2026-12-22",
+  "dateModified": "2027-01-01",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://paolodona.com/#paolo",
@@ -366,6 +366,14 @@
     }
   ],
   "blogPosts": [
+    {
+      "title": "I rebuilt my heating app in a day and a half",
+      "url": "https://paolodona.com/blog/rebuilding-my-heating-app.html",
+      "markdownUrl": "https://paolodona.com/blog/rebuilding-my-heating-app.html.md",
+      "datePublished": "2027-01-01",
+      "summary": "My Fantini Cosmi heating app was slow and never told me when something was wrong. So I reverse engineered it, worked out how it talks to the server, and built my own with push notifications and anomaly detection.",
+      "wordCount": 883
+    },
     {
       "title": "Tuscany Trail 2025: two old bulls and a buck",
       "url": "https://paolodona.com/blog/tuscany-trail-2025.html",
