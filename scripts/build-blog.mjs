@@ -405,7 +405,7 @@ function postTemplate({ title, date, summary, body, slug, wordCount }) {
 	<link rel="alternate" type="text/markdown" title="${attrEscape(title)} — Markdown" href="/blog/${slug}.html.md">
 	<link rel="preload" href="/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="/css/custom.css">
+	<link rel="stylesheet" href="/css/custom.css?v=20270101-radius">
 	<script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 	</script>
