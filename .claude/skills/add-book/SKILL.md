@@ -55,7 +55,7 @@ Open `bookshelf.html`, find `<ul class="book-grid">`, and insert the new `<li>` 
 ```html
 			<li>
 				<a href="<URL>" target="_blank" rel="noopener" title="<Title> — <Author>">
-					<img src="img/books/<slug>.jpg" alt="<Title> by <Author>">
+					<img src="/img/books/<slug>.jpg" alt="<Title> by <Author>" width="<width>" height="<height>">
 					<span class="book-caption"><Title><span class="book-author"><Author></span></span>
 				</a>
 			</li>
@@ -81,9 +81,9 @@ Open `bookshelf.html`, find `<ul class="book-grid">`, and insert the new `<li>` 
 
 For several authors, make `author` an array of `Person` objects. This is JSON, not HTML, so write apostrophes, ampersands and accented characters literally (no HTML entities). Check that the block still parses as JSON after editing.
 
-### 6. Do NOT run the build
+### 6. Run the build
 
-`bookshelf.html` is hand-edited — it is **not** a generated file. The build script does not touch it, and the bookshelf does not appear in `llms-full.txt`. So no `npm run build` is needed for a book addition.
+`bookshelf.html` is hand-edited. After the grid and JSON-LD are updated, run `npm run build` so `site.json`, `bookshelf.html.md`, and `llms-full.txt` pick up the new book. The build fails if the visible grid and the JSON-LD book names disagree.
 
 ### 7. Show the diff and stop
 

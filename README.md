@@ -86,13 +86,13 @@ Posts are sorted by their `date` front-matter (newest first). The script is idem
    ```html
    <li>
      <a href="https://amazon.../dp/ASIN" target="_blank" rel="noopener" title="Title — Author">
-       <img src="img/books/slug.jpg" alt="Title by Author">
+       <img src="/img/books/slug.jpg" alt="Title by Author" width="600" height="900">
        <span class="book-caption">Title<span class="book-author">Author</span></span>
      </a>
    </li>
    ```
 
-No build step needed for bookshelf changes.
+Then run `npm run build` so the generated bookshelf copies stay in sync.
 
 ## Adding a side project
 

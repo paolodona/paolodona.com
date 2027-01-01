@@ -2,11 +2,12 @@
 
 A selection of books Paolo Donà is reading or has read and enjoyed.
 
+- [Radical Candor](https://www.radicalcandor.com/the-book) by Kim Scott
 - [Scaling People](https://press.stripe.com/scaling-people) by Claire Hughes Johnson
 - [Slow Productivity](https://www.amazon.co.uk/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X) by Cal Newport
 - [Four Thousand Weeks](https://www.amazon.co.uk/Four-Thousand-Weeks-Embrace-thousand/dp/1784704008) by Oliver Burkeman
 - [Indistractable](https://www.amazon.co.uk/Indistractable-Control-Your-Attention-Choose/dp/1526610205) by Nir Eyal
-- [Building a Second Brain](https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte) by Tiago Forte
+- [Building a Second Brain](https://buildingasecondbrain.com/book) by Tiago Forte
 - [Essentialism](https://www.amazon.co.uk/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0753555166) by Greg McKeown
 - [Priceless](https://www.amazon.co.uk/Priceless-Hidden-Psychology-William-Poundstone/dp/1851688293) by William Poundstone
 - [High Growth Handbook](https://press.stripe.com/high-growth-handbook) by Elad Gil

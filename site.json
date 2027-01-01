@@ -117,7 +117,7 @@
       "name": "Side Projects",
       "url": "https://paolodona.com/side-projects.html",
       "markdownUrl": "https://paolodona.com/side-projects.html.md",
-      "description": "Whatevernote, Este Bike, and other projects built outside the day job."
+      "description": "Whatevernote, ZibZib, Soft Hands, and other projects built outside the day job."
     },
     {
       "name": "Bookshelf",
@@ -229,20 +229,31 @@
     {
       "name": "Este Bike Website",
       "url": "https://www.estebike.it",
-      "summary": "Local cycling club website for Este Bike in Este, Italy, the home base for road, gravel and MTB rides in the Veneto."
+      "summary": "My local cycling club in Este, Italy — the home base for my road, gravel and MTB rides whenever I’m back in the Veneto."
     },
     {
       "name": "Whatevernote",
       "url": "https://www.whatevernote.com",
-      "summary": "A lightning-fast, distributed, offline-first note-taking app."
+      "summary": "A lightning-fast, distributed, offline-first note-taking app. I’m OCD about my TODO lists!"
+    },
+    {
+      "name": "ZibZib",
+      "url": "https://zibzib.it",
+      "summary": "A speaking game in Italian for kids: a friendly alien asks questions, you answer out loud, and you practise explaining things clearly while collecting new words. Play it at zibzib.it."
     },
     {
       "name": "Soft Hands",
       "url": "https://handpan.paolodona.com",
-      "summary": "A phone app for learning the handpan from zero, both hands together."
+      "summary": "A handpan trainer for complete beginners, built for my wife’s Christmas present. Try it at handpan.paolodona.com."
     }
   ],
   "books": [
+    {
+      "title": "Radical Candor",
+      "author": "Kim Scott",
+      "url": "https://www.radicalcandor.com/the-book",
+      "image": "https://paolodona.com/img/books/radical-candor.jpg"
+    },
     {
       "title": "Scaling People",
       "author": "Claire Hughes Johnson",
@@ -270,7 +281,7 @@
     {
       "title": "Building a Second Brain",
       "author": "Tiago Forte",
-      "url": "https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte",
+      "url": "https://buildingasecondbrain.com/book",
       "image": "https://paolodona.com/img/books/building-a-second-brain.jpg"
     },
     {
@@ -408,8 +419,8 @@
       "url": "https://paolodona.com/blog/king-alfreds-way-charity-cycle.html",
       "markdownUrl": "https://paolodona.com/blog/king-alfreds-way-charity-cycle.html.md",
       "datePublished": "2026-05-24",
-      "summary": "In June I will ride King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.",
-      "wordCount": 297
+      "summary": "In June 2026 I rode King Alfred's Way with Staycity colleagues in memory of Keith Freeman, raising funds for Focus Ireland and Crisis.",
+      "wordCount": 285
     },
     {
       "title": "Talking to Oracle OPERA in plain English",

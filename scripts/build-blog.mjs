@@ -15,6 +15,7 @@ const blogIndex = join(root, 'blog.html');
 const SITE_URL = 'https://paolodona.com';
 const SITE_AUTHOR = 'Paolo Donà';
 const SITE_IMAGE = `${SITE_URL}/img/paolodona.png`;
+const SITE_OG_IMAGE = `${SITE_URL}/img/og.png`;
 
 const profile = {
 	name: 'Paolo Donà',
@@ -92,47 +93,81 @@ const education = [
 	{ institution: 'Istituto Tecnico Industriale, Belluno', credential: 'Technical diploma in Electronics and Telecommunications', year: '1996' }
 ];
 
-const sideProjects = [
-	{
-		name: 'Este Bike Website',
-		url: 'https://www.estebike.it',
-		summary: 'Local cycling club website for Este Bike in Este, Italy, the home base for road, gravel and MTB rides in the Veneto.'
-	},
-	{
-		name: 'Whatevernote',
-		url: 'https://www.whatevernote.com',
-		summary: 'A lightning-fast, distributed, offline-first note-taking app.'
-	},
-	{
-		name: 'Soft Hands',
-		url: 'https://handpan.paolodona.com',
-		summary: 'A phone app for learning the handpan from zero, both hands together.'
-	}
-];
+function decodeHtml(value) {
+	return String(value)
+		.replace(/&amp;/g, '&')
+		.replace(/&rsquo;/g, '’')
+		.replace(/&lsquo;/g, '‘')
+		.replace(/&mdash;/g, '—')
+		.replace(/&ndash;/g, '–')
+		.replace(/&quot;/g, '"')
+		.replace(/&#39;/g, "'");
+}
 
-const books = [
-	{ title: 'Scaling People', author: 'Claire Hughes Johnson', url: 'https://press.stripe.com/scaling-people', image: `${SITE_URL}/img/books/scaling-people.jpg` },
-	{ title: 'Slow Productivity', author: 'Cal Newport', url: 'https://www.amazon.co.uk/Slow-Productivity-Accomplishment-Without-Burnout/dp/024165291X', image: `${SITE_URL}/img/books/slow-productivity.jpg` },
-	{ title: 'Four Thousand Weeks', author: 'Oliver Burkeman', url: 'https://www.amazon.co.uk/Four-Thousand-Weeks-Embrace-thousand/dp/1784704008', image: `${SITE_URL}/img/books/four-thousand-weeks.jpg` },
-	{ title: 'Indistractable', author: 'Nir Eyal', url: 'https://www.amazon.co.uk/Indistractable-Control-Your-Attention-Choose/dp/1526610205', image: `${SITE_URL}/img/books/indistractable.jpg` },
-	{ title: 'Building a Second Brain', author: 'Tiago Forte', url: 'https://www.amazon.co.uk/s?k=Building+a+Second+Brain+Tiago+Forte', image: `${SITE_URL}/img/books/building-a-second-brain.jpg` },
-	{ title: 'Essentialism', author: 'Greg McKeown', url: 'https://www.amazon.co.uk/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0753555166', image: `${SITE_URL}/img/books/essentialism.jpg` },
-	{ title: 'Priceless', author: 'William Poundstone', url: 'https://www.amazon.co.uk/Priceless-Hidden-Psychology-William-Poundstone/dp/1851688293', image: `${SITE_URL}/img/books/priceless.jpg` },
-	{ title: 'High Growth Handbook', author: 'Elad Gil', url: 'https://press.stripe.com/high-growth-handbook', image: `${SITE_URL}/img/books/high-growth-handbook.jpg` },
-	{ title: 'Principles', author: 'Ray Dalio', url: 'https://www.principles.com/', image: `${SITE_URL}/img/books/principles.jpg` },
-	{ title: 'Principles for Dealing with the Changing World Order', author: 'Ray Dalio', url: 'https://www.principles.com/', image: `${SITE_URL}/img/books/changing-world-order.jpg` },
-	{ title: 'How to Avoid a Climate Disaster', author: 'Bill Gates', url: 'https://www.gatesnotes.com/How-to-Avoid-a-Climate-Disaster-announcement', image: `${SITE_URL}/img/books/how-to-avoid-a-climate-disaster.jpg` },
-	{ title: 'Permanent Record', author: 'Edward Snowden', url: 'https://www.amazon.co.uk/Permanent-Record-Edward-Snowden/dp/1529035694', image: `${SITE_URL}/img/books/permanent-record.jpg` },
-	{ title: 'Freakonomics', author: 'Steven D. Levitt & Stephen J. Dubner', url: 'https://www.amazon.co.uk/Freakonomics-Rogue-Economist-Explores-Everything/dp/0141030089', image: `${SITE_URL}/img/books/freakonomics.jpg` },
-	{ title: 'The Coming Wave', author: 'Mustafa Suleyman', url: 'https://the-coming-wave.com/', image: `${SITE_URL}/img/books/the-coming-wave.jpg` },
-	{ title: 'Digital Minimalism', author: 'Cal Newport', url: 'https://www.amazon.co.uk/Digital-Minimalism-Choosing-Focused-Noisy/dp/0241341132', image: `${SITE_URL}/img/books/digital-minimalism.jpg` },
-	{ title: "It Doesn't Have to Be Crazy at Work", author: 'Jason Fried & David Heinemeier Hansson', url: 'https://basecamp.com/books', image: `${SITE_URL}/img/books/it-doesnt-have-to-be-crazy-at-work.jpg` },
-	{ title: 'Deep Work', author: 'Cal Newport', url: 'https://www.amazon.co.uk/Deep-Work-Focused-Success-Distracted/dp/0349411905', image: `${SITE_URL}/img/books/deep-work.jpg` },
-	{ title: 'Evil Plans', author: 'Hugh MacLeod', url: 'https://www.amazon.co.uk/Evil-Plans-Having-Road-Domination/dp/1591843847', image: `${SITE_URL}/img/books/evil-plans.jpg` },
-	{ title: 'Profit First', author: 'Mike Michalowicz', url: 'https://www.amazon.co.uk/Profit-First-Transform-Cash-Eating-Money-Making/dp/073521414X', image: `${SITE_URL}/img/books/profit-first.jpg` },
-	{ title: 'Berkshire Hathaway: Letters to Shareholders 1965-2024', author: 'Warren E. Buffett', url: 'https://www.berkshirehathaway.com/letters/letters.html', image: `${SITE_URL}/img/books/berkshire-hathaway-letters.jpg` },
-	{ title: 'Fooled by Randomness', author: 'Nassim Nicholas Taleb', url: 'https://www.fooledbyrandomness.com/', image: `${SITE_URL}/img/books/fooled-by-randomness.jpg` }
-];
+function stripTags(value) {
+	return decodeHtml(String(value).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').trim());
+}
+
+function readBooksFromPage() {
+	const html = readFileSync(join(root, 'bookshelf.html'), 'utf8');
+	const books = [];
+	const re = /<a href="([^"]+)"[^>]*title="([^"]+)">\s*<img src="([^"]+)"/g;
+	let match;
+	while ((match = re.exec(html))) {
+		const label = decodeHtml(match[2]);
+		const splitAt = label.lastIndexOf(' — ');
+		const title = splitAt === -1 ? label : label.slice(0, splitAt);
+		const author = splitAt === -1 ? '' : label.slice(splitAt + 3);
+		const imagePath = match[3].startsWith('/') ? match[3] : `/${match[3]}`;
+		books.push({ title, author, url: match[1], image: `${SITE_URL}${imagePath}` });
+	}
+	return books;
+}
+
+function readProjectsFromPage() {
+	const html = readFileSync(join(root, 'side-projects.html'), 'utf8');
+	const projects = [];
+	const re = /<li class="entry">\s*<h2 class="entry__title"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h2>\s*<p class="entry__summary">([\s\S]*?)<\/p>/g;
+	let match;
+	while ((match = re.exec(html))) {
+		const block = match[0] + html.slice(match.index + match[0].length, match.index + match[0].length + 400);
+		const external = [...block.matchAll(/href="(https?:\/\/[^"]+)"/g)].map(item => item[1]);
+		projects.push({
+			name: decodeHtml(match[2]),
+			url: external[0] || match[1],
+			summary: stripTags(match[3])
+		});
+	}
+	return projects;
+}
+
+function jsonLdNames(html, typeName) {
+	const names = [];
+	const re = new RegExp(`"@type": "${typeName}"[\\s\\S]*?"name": "([^"]+)"`, 'g');
+	let match;
+	while ((match = re.exec(html))) names.push(match[1]);
+	return names;
+}
+
+function assertSameList(label, visible, structured) {
+	const left = visible.join(' | ');
+	const right = structured.join(' | ');
+	if (left !== right) {
+		throw new Error(`${label} lists disagree.\nVisible: ${left}\nStructured data: ${right}`);
+	}
+}
+
+const books = readBooksFromPage();
+const sideProjects = readProjectsFromPage();
+assertSameList('Bookshelf', books.map(book => book.title), jsonLdNames(readFileSync(join(root, 'bookshelf.html'), 'utf8'), 'Book'));
+{
+	const html = readFileSync(join(root, 'side-projects.html'), 'utf8');
+	const structured = [];
+	const re = /"@type": "(?:CreativeWork|SoftwareApplication)"[\s\S]*?"name": "([^"]+)"/g;
+	let match;
+	while ((match = re.exec(html))) structured.push(match[1]);
+	assertSameList('Side projects', sideProjects.map(project => project.name), structured);
+}
 
 const STATIC_PAGES = [
 	{
@@ -175,7 +210,7 @@ ${education.map(item => `- ${item.institution}: ${item.credential}, ${item.year}
 		path: '/side-projects.html',
 		markdownPath: '/side-projects.html.md',
 		title: 'Side Projects',
-		summary: 'Whatevernote, Este Bike, and other projects built outside the day job.',
+		summary: 'Whatevernote, ZibZib, Soft Hands, and other projects built outside the day job.',
 		markdown: () => `# Side Projects
 
 Things Paolo Donà has built outside the day job.
@@ -221,12 +256,13 @@ const navHtml = `
 			<a href="/side-projects.html">Side Projects</a>
 			<a href="/bookshelf.html">Bookshelf</a>
 			<a href="/blog.html">Blog</a>
-		</nav>`;
+		</nav>
+		<div id="content" tabindex="-1">`;
 
 const footerHtml = `
 		<footer class="site-footer">
-			<span>&copy; 2026 Paolo Don&agrave;</span>
-			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
+			<span>&copy; 2027 Paolo Don&agrave;</span>
+			<span><a href="https://www.linkedin.com/in/paolodona">LinkedIn</a> &middot; <a href="/feed.xml">RSS</a> &middot; <a href="mailto:paolo.dona@gmail.com">Email</a></span>
 		</footer>`;
 
 function formatHumanDate(iso) {
@@ -246,6 +282,59 @@ const xmlEscape = (s) => String(s)
 	.replace(/'/g, '&apos;');
 
 const attrEscape = (s) => String(s).replace(/"/g, '&quot;');
+
+function imageSize(filePath) {
+	const buf = readFileSync(filePath);
+	if (buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50) {
+		return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+	}
+	if (buf[0] === 0xff && buf[1] === 0xd8) {
+		let offset = 2;
+		while (offset < buf.length - 8) {
+			if (buf[offset] !== 0xff) { offset += 1; continue; }
+			const marker = buf[offset + 1];
+			if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+				return { height: buf.readUInt16BE(offset + 5), width: buf.readUInt16BE(offset + 7) };
+			}
+			if (marker === 0xd8 || marker === 0xd9) { offset += 2; continue; }
+			const length = buf.readUInt16BE(offset + 2);
+			offset += 2 + length;
+		}
+	}
+	return null;
+}
+
+function enhanceImages(html) {
+	let index = 0;
+	return html.replace(/<img\b([^>]*?)>/g, (full, attrs) => {
+		const srcMatch = attrs.match(/\ssrc="([^"]+)"/);
+		if (!srcMatch) return full;
+		const src = srcMatch[1];
+		const rel = src.startsWith('/') ? src.slice(1) : src;
+		const filePath = join(root, rel);
+		let next = attrs;
+		if (!/\swidth=/.test(next) && existsSync(filePath)) {
+			const size = imageSize(filePath);
+			if (size) next += ` width="${size.width}" height="${size.height}"`;
+		}
+		if (!/\sloading=/.test(next)) {
+			next += index === 0 ? ' loading="eager"' : ' loading="lazy"';
+		}
+		if (!/\sdecoding=/.test(next)) next += ' decoding="async"';
+		index += 1;
+		return `<img${next}>`;
+	});
+}
+
+function postNavHtml(slug) {
+	const index = posts.findIndex(post => post.slug === slug);
+	const newer = index > 0 ? posts[index - 1] : null;
+	const older = index >= 0 && index < posts.length - 1 ? posts[index + 1] : null;
+	const parts = ['<a href="/blog.html">Back to blog</a>'];
+	if (newer) parts.push(`<a href="/blog/${newer.slug}.html">Newer: ${newer.title}</a>`);
+	if (older) parts.push(`<a href="/blog/${older.slug}.html">Older: ${older.title}</a>`);
+	return parts.join('\n\t\t\t');
+}
 
 function postTemplate({ title, date, summary, body, slug, wordCount }) {
 	const url = `${SITE_URL}/blog/${slug}.html`;
@@ -304,23 +393,26 @@ function postTemplate({ title, date, summary, body, slug, wordCount }) {
 	<meta property="og:title" content="${attrEscape(title)}">
 	<meta property="og:description" content="${desc}">
 	<meta property="og:url" content="${url}">
-	<meta property="og:image" content="${SITE_IMAGE}">
+	<meta property="og:image" content="${SITE_OG_IMAGE}">
 	<meta property="article:author" content="Paolo Don&agrave;">
 	<meta property="article:published_time" content="${date}">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="${attrEscape(title)}">
 	<meta name="twitter:description" content="${desc}">
-	<meta name="twitter:image" content="${SITE_IMAGE}">
-	<link rel="shortcut icon" href="/img/paolodona.png">
+	<meta name="twitter:image" content="${SITE_OG_IMAGE}">
+	<link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
+	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 	<link rel="alternate" type="application/rss+xml" title="Paolo Don&agrave; — Blog" href="/feed.xml">
 	<link rel="alternate" type="text/markdown" title="${attrEscape(title)} — Markdown" href="/blog/${slug}.html.md">
-	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+	<link rel="preload" href="/fonts/montserrat-400.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="/css/custom.css">
 	<script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 	</script>
 </head>
 <body>
+	<a class="skip-link" href="#content">Skip to content</a>
 	<main class="page">${navHtml}
 
 		<article itemscope itemtype="https://schema.org/BlogPosting">
@@ -332,6 +424,10 @@ ${JSON.stringify(ld, null, 2)}
 ${body}
 			</div>
 		</article>
+		<nav class="post-nav" aria-label="Post">
+			${postNavHtml(slug)}
+		</nav>
+		</div>
 ${footerHtml}
 	</main>
 	<script src="/js/external-links.js" defer></script>
@@ -349,7 +445,7 @@ const posts = files.map(file => {
 	const date = data.date instanceof Date
 		? data.date.toISOString().slice(0, 10)
 		: String(data.date);
-	const body = marked.parse(content);
+	const body = enhanceImages(marked.parse(content));
 	const wordCount = content.split(/\s+/).filter(Boolean).length;
 	return { slug, title: data.title, date, summary: data.summary || '', body, markdown: content.trim(), wordCount };
 });
@@ -395,6 +491,22 @@ const updated = updatedList.replace(
 );
 writeFileSync(blogIndex, updated);
 console.log(`updated blog.html with ${posts.length} post(s)`);
+
+const homePath = join(root, 'index.html');
+const homeRaw = readFileSync(homePath, 'utf8');
+const latestHtml = posts.slice(0, 3).map(p => `			<li class="entry">
+				<h2 class="entry__title"><a href="/blog/${p.slug}.html">${p.title}</a></h2>
+				<p class="entry__meta">${formatHumanDate(p.date)}</p>
+				<p class="entry__summary">${p.summary}</p>
+			</li>`).join('\n');
+if (!/<!-- latest:start -->[\s\S]*?<!-- latest:end -->/.test(homeRaw)) {
+	throw new Error('index.html is missing the latest-writing markers');
+}
+writeFileSync(homePath, homeRaw.replace(
+	/<!-- latest:start -->[\s\S]*?<!-- latest:end -->/,
+	`<!-- latest:start -->\n${latestHtml}\n\t\t\t<!-- latest:end -->`
+));
+console.log('updated index.html with the latest 3 posts');
 
 for (const page of STATIC_PAGES) {
 	writeFileSync(join(root, page.markdownPath.slice(1)), page.markdown().trim() + '\n');
