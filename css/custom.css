@@ -20,25 +20,6 @@
 
 html { -webkit-text-size-adjust: 100%; }
 
-.skip-link {
-	position: absolute;
-	left: 12px;
-	top: -48px;
-	z-index: 20;
-	padding: 8px 12px;
-	background: #ffffff;
-	color: #1a1a1a;
-	border-bottom: none;
-}
-
-.skip-link:focus {
-	top: 12px;
-}
-
-#content:focus {
-	outline: none;
-}
-
 body {
 	margin: 0;
 	background: #ffffff;
@@ -912,18 +893,18 @@ body.lightbox-open { overflow: hidden; }
 	font-size: 15px;
 }
 
-.project-shot {
+.project-banner {
 	display: block;
-	margin: 12px 0 0;
+	margin: 0 0 14px;
 	border-bottom: none;
-	max-width: 420px;
+	border-radius: 6px;
+	overflow: hidden;
+	background: #f4f4f4;
 }
 
-.project-shot img {
+.project-banner img {
 	width: 100%;
 	height: auto;
-	border: 1px solid #e5e5e5;
-	border-radius: 6px;
 }
 
 .latest-writing {

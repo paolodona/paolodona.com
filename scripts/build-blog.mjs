@@ -127,7 +127,7 @@ function readBooksFromPage() {
 function readProjectsFromPage() {
 	const html = readFileSync(join(root, 'side-projects.html'), 'utf8');
 	const projects = [];
-	const re = /<li class="entry">\s*<h2 class="entry__title"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h2>\s*<p class="entry__summary">([\s\S]*?)<\/p>/g;
+	const re = /<li class="entry">[\s\S]*?<h2 class="entry__title"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h2>\s*<p class="entry__summary">([\s\S]*?)<\/p>/g;
 	let match;
 	while ((match = re.exec(html))) {
 		const block = match[0] + html.slice(match.index + match[0].length, match.index + match[0].length + 400);
@@ -256,8 +256,7 @@ const navHtml = `
 			<a href="/side-projects.html">Side Projects</a>
 			<a href="/bookshelf.html">Bookshelf</a>
 			<a href="/blog.html">Blog</a>
-		</nav>
-		<div id="content" tabindex="-1">`;
+		</nav>`;
 
 const footerHtml = `
 		<footer class="site-footer">
@@ -412,7 +411,6 @@ ${JSON.stringify(ld, null, 2)}
 	</script>
 </head>
 <body>
-	<a class="skip-link" href="#content">Skip to content</a>
 	<main class="page">${navHtml}
 
 		<article itemscope itemtype="https://schema.org/BlogPosting">
@@ -427,7 +425,6 @@ ${body}
 		<nav class="post-nav" aria-label="Post">
 			${postNavHtml(slug)}
 		</nav>
-		</div>
 ${footerHtml}
 	</main>
 	<script src="/js/external-links.js" defer></script>
